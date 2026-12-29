@@ -1,0 +1,28 @@
+{
+  "before": {
+    "head_different_pixels": [
+      0,
+      89,
+      94,
+      0,
+      0,
+      87,
+      94,
+      89
+    ],
+    "frames_with_change": 5
+  },
+  "after": {
+    "head_different_pixels": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "frames_with_change": 0
+  }
+}

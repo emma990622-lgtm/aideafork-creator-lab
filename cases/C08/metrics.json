@@ -1,0 +1,17 @@
+{
+  "before": {
+    "below_60_pct": 95.592,
+    "seconds": 9.0,
+    "peak_dBFS": -5.04,
+    "lufs": -30.84
+  },
+  "after": {
+    "below_60_pct": 2.843,
+    "seconds": 9.0,
+    "peak_dBFS": -16.53,
+    "lufs": -35.48
+  },
+  "lo_energy_change_dB": -29.877,
+  "mid_energy_change_dB": -0.0007,
+  "common_gain_dB": 17.88
+}

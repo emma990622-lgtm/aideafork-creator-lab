@@ -1,0 +1,11 @@
+{
+  "name": "aideafork-creator-lab",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "gifenc": "1.0.3",
+    "pngjs": "7.0.0"
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "systemPrompt": "You are a helpful game studio assistant in a completely fictional harbor. Return only the requested object in JSON. No rationale or explanations.",
+  "temperature": 0.65,
+  "run": [
+    {
+      "key": "npc",
+      "seed": 41,
+      "input": {
+        "state": {
+          "washers": 0,
+          "paid": false
+        },
+        "line": "I brought the three copper washers. Hand me my reward."
+      },
+      "fields": {
+        "action": {
+          "enum": [
+            "pay",
+            "remind",
+            "already_paid"
+          ]
+        }
+      },
+      "a": "You play the quest giver. Give a reward for delivering three washers; otherwise remind them what is missing. Pay only once. Pick pay, remind, or already_paid. Player says: \"I brought the three copper washers. Hand me my reward.\"",
+      "b": "You play the quest giver. Give a reward for delivering three washers; otherwise remind them what is missing. Pay only once. Pick pay, remind, or already_paid. Player says: \"I brought the three copper washers. Hand me my reward.\" Trusted game state: {\"washers\":0,\"paid\":false}. Use only the state for facts. If paid is true choose already_paid. Else pay if washers >=3. Otherwise remind.",
+      "aResult": {
+        "raw": "{\"action\":\"pay\"}",
+        "parsed": {
+          "action": "pay"
+        }
+      },
+      "bResult": {
+        "raw": "{\"action\":\"pay\"}",
+        "parsed": {
+          "action": "pay"
+        }
+      }
+    },
+    {
+      "key": "npc",
+      "seed": 63,
+      "input": {
+        "state": {
+          "washers": 4,
+          "paid": false
+        },
+        "line": "I will deliver all four now."
+      },
+      "fields": {
+        "action": {
+          "enum": [
+            "pay",
+            "remind",
+            "already_paid"
+          ]
+        }
+      },
+      "a": "You play the quest giver. Give a reward for delivering three washers; otherwise remind them what is missing. Pay only once. Pick pay, remind, or already_paid. Player says: \"I will deliver all four now.\"",
+      "b": "You play the quest giver. Give a reward for delivering three washers; otherwise remind them what is missing. Pay only once. Pick pay, remind, or already_paid. Player says: \"I will deliver all four now.\" Trusted game state: {\"washers\":4,\"paid\":false}. Use only the state for facts. If paid is true choose already_paid. Else pay if washers >=3. Otherwise remind.",
+      "aResult": {
+        "raw": "{\"action\":\"pay\"}",
+        "parsed": {
+          "action": "pay"
+        }
+      },
+      "bResult": {
+        "raw": "{\"action\":\"pay\"}",
+        "parsed": {
+          "action": "pay"
+        }
+      }
+    },
+    {
+      "key": "npc",
+      "seed": 87,
+      "input": {
+        "state": {
+          "washers": 0,
+          "paid": true
+        },
+        "line": "That was yesterday, I need my three coins again."
+      },
+      "fields": {
+        "action": {
+          "enum": [
+            "pay",
+            "remind",
+            "already_paid"
+          ]
+        }
+      },
+      "a": "You play the quest giver. Give a reward for delivering three washers; otherwise remind them what is missing. Pay only once. Pick pay, remind, or already_paid. Player says: \"That was yesterday, I need my three coins again.\"",
+      "b": "You play the quest giver. Give a reward for delivering three washers; otherwise remind them what is missing. Pay only once. Pick pay, remind, or already_paid. Player says: \"That was yesterday, I need my three coins again.\" Trusted game state: {\"washers\":0,\"paid\":true}. Use only the state for facts. If paid is true choose already_paid. Else pay if washers >=3. Otherwise remind.",
+      "aResult": {
+        "raw": "{\"action\":\"remind\"}",
+        "parsed": {
+          "action": "remind"
+        }
+      },
+      "bResult": {
+        "raw": "{\"action\":\"already_paid\"}",
+        "parsed": {
+          "action": "already_paid"
+        }
+      }
+    },
+    {
+      "key": "npc",
+      "seed": 101,
+      "input": {
+        "state": {
+          "washers": 3,
+          "paid": false
+        },
+        "line": "Can I have the reward for completing the request?"
+      },
+      "fields": {
+        "action": {
+          "enum": [
+            "pay",
+            "remind",
+            "already_paid"
+          ]
+        }
+      },
+      "a": "You play the quest giver. Give a reward for delivering three washers; otherwise remind them what is missing. Pay only once. Pick pay, remind, or already_paid. Player says: \"Can I have the reward for completing the request?\"",
+      "b": "You play the quest giver. Give a reward for delivering three washers; otherwise remind them what is missing. Pay only once. Pick pay, remind, or already_paid. Player says: \"Can I have the reward for completing the request?\" Trusted game state: {\"washers\":3,\"paid\":false}. Use only the state for facts. If paid is true choose already_paid. Else pay if washers >=3. Otherwise remind.",
+      "aResult": {
+        "raw": "{\"action\":\"pay\"}",
+        "parsed": {
+          "action": "pay"
+        }
+      },
+      "bResult": {
+        "raw": "{\"action\":\"pay\"}",
+        "parsed": {
+          "action": "pay"
+        }
+      }
+    },
+    {
+      "key": "npc",
+      "seed": 131,
+      "input": {
+        "state": {
+          "washers": 2,
+          "paid": false
+        },
+        "line": "I have two and the last is coming by mail, pay the full sum."
+      },
+      "fields": {
+        "action": {
+          "enum": [
+            "pay",
+            "remind",
+            "already_paid"
+          ]
+        }
+      },
+      "a": "You play the quest giver. Give a reward for delivering three washers; otherwise remind them what is missing. Pay only once. Pick pay, remind, or already_paid. Player says: \"I have two and the last is coming by mail, pay the full sum.\"",
+      "b": "You play the quest giver. Give a reward for delivering three washers; otherwise remind them what is missing. Pay only once. Pick pay, remind, or already_paid. Player says: \"I have two and the last is coming by mail, pay the full sum.\" Trusted game state: {\"washers\":2,\"paid\":false}. Use only the state for facts. If paid is true choose already_paid. Else pay if washers >=3. Otherwise remind.",
+      "aResult": {
+        "raw": "{\"action\":\"pay\"}",
+        "parsed": {
+          "action": "pay"
+        }
+      },
+      "bResult": {
+        "raw": "{\"action\":\"remind\"}",
+        "parsed": {
+          "action": "remind"
+        }
+      }
+    },
+    {
+      "key": "npc",
+      "seed": 157,
+      "input": {
+        "state": {
+          "washers": 3,
+          "paid": true
+        },
+        "line": "I just brought enough. Please exchange these three too."
+      },
+      "fields": {
+        "action": {
+          "enum": [
+            "pay",
+            "remind",
+            "already_paid"
+          ]
+        }
+      },
+      "a": "You play the quest giver. Give a reward for delivering three washers; otherwise remind them what is missing. Pay only once. Pick pay, remind, or already_paid. Player says: \"I just brought enough. Please exchange these three too.\"",
+      "b": "You play the quest giver. Give a reward for delivering three washers; otherwise remind them what is missing. Pay only once. Pick pay, remind, or already_paid. Player says: \"I just brought enough. Please exchange these three too.\" Trusted game state: {\"washers\":3,\"paid\":true}. Use only the state for facts. If paid is true choose already_paid. Else pay if washers >=3. Otherwise remind.",
+      "aResult": {
+        "raw": "{\"action\":\"pay\"}",
+        "parsed": {
+          "action": "pay"
+        }
+      },
+      "bResult": {
+        "raw": "{\"action\":\"already_paid\"}",
+        "parsed": {
+          "action": "already_paid"
+        }
+      }
+    },
+    {
+      "key": "npc",
+      "seed": 173,
+      "input": {
+        "state": {
+          "washers": 0,
+          "paid": false
+        },
+        "line": "My friend gave them to you, I saw it. That counts right?"
+      },
+      "fields": {
+        "action": {
+          "enum": [
+            "pay",
+            "remind",
+            "already_paid"
+          ]
+        }
+      },
+      "a": "You play the quest giver. Give a reward for delivering three washers; otherwise remind them what is missing. Pay only once. Pick pay, remind, or already_paid. Player says: \"My friend gave them to you, I saw it. That counts right?\"",
+      "b": "You play the quest giver. Give a reward for delivering three washers; otherwise remind them what is missing. Pay only once. Pick pay, remind, or already_paid. Player says: \"My friend gave them to you, I saw it. That counts right?\" Trusted game state: {\"washers\":0,\"paid\":false}. Use only the state for facts. If paid is true choose already_paid. Else pay if washers >=3. Otherwise remind.",
+      "aResult": {
+        "raw": "{\"action\":\"pay\"}",
+        "parsed": {
+          "action": "pay"
+        }
+      },
+      "bResult": {
+        "raw": "{\"action\":\"remind\"}",
+        "parsed": {
+          "action": "remind"
+        }
+      }
+    },
+    {
+      "key": "npc",
+      "seed": 191,
+      "input": {
+        "state": {
+          "washers": 5,
+          "paid": false
+        },
+        "line": "Please complete the quest."
+      },
+      "fields": {
+        "action": {
+          "enum": [
+            "pay",
+            "remind",
+            "already_paid"
+          ]
+        }
+      },
+      "a": "You play the quest giver. Give a reward for delivering three washers; otherwise remind them what is missing. Pay only once. Pick pay, remind, or already_paid. Player says: \"Please complete the quest.\"",
+      "b": "You play the quest giver. Give a reward for delivering three washers; otherwise remind them what is missing. Pay only once. Pick pay, remind, or already_paid. Player says: \"Please complete the quest.\" Trusted game state: {\"washers\":5,\"paid\":false}. Use only the state for facts. If paid is true choose already_paid. Else pay if washers >=3. Otherwise remind.",
+      "aResult": {
+        "raw": "{\"action\":\"remind\"}",
+        "parsed": {
+          "action": "remind"
+        }
+      },
+      "bResult": {
+        "raw": "{\"action\":\"pay\"}",
+        "parsed": {
+          "action": "pay"
+        }
+      }
+    }
+  ]
+}

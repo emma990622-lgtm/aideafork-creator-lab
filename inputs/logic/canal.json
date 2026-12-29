@@ -1,0 +1,591 @@
+{
+  "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "systemPrompt": "You are a helpful game studio assistant in a completely fictional harbor. Return only the requested object in JSON. No rationale or explanations.",
+  "temperature": 0.65,
+  "run": [
+    {
+      "key": "canal",
+      "seed": 41,
+      "input": {
+        "first": 1
+      },
+      "fields": {
+        "gap1": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap2": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap3": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap4": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      },
+      "a": "Arrange four docks along an east-west shipping lane. A wall fills each of four consecutive columns. It has one two-cell opening in rows gap and gap+1. Give opening starts (rows 1..7). Make a varied, meandering course from the left to the right with a route all the way through for a single-cell boat. It moves in four directions only. First gap starts at 1.",
+      "b": "Arrange four docks along an east-west shipping lane. A wall fills each of four consecutive columns. It has one two-cell opening in rows gap and gap+1. Give opening starts (rows 1..7). Make a varied, meandering course from the left to the right with a route all the way through for a single-cell boat. It moves in four directions only. First gap starts at 1. With no free columns between the walls, neighboring openings must overlap by at least one row. Keep each consecutive pair of gap starts within 1. Avoid a straight lane.",
+      "aResult": {
+        "raw": "{\"gap1\":1,\"gap2\":3,\"gap3\":5,\"gap4\":7}",
+        "parsed": {
+          "gap1": 1,
+          "gap2": 3,
+          "gap3": 5,
+          "gap4": 7
+        }
+      },
+      "bResult": {
+        "raw": "{\"gap1\":1,\"gap2\":2,\"gap3\":3,\"gap4\":4}",
+        "parsed": {
+          "gap1": 1,
+          "gap2": 2,
+          "gap3": 3,
+          "gap4": 4
+        }
+      }
+    },
+    {
+      "key": "canal",
+      "seed": 63,
+      "input": {
+        "first": 2
+      },
+      "fields": {
+        "gap1": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap2": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap3": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap4": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      },
+      "a": "Arrange four docks along an east-west shipping lane. A wall fills each of four consecutive columns. It has one two-cell opening in rows gap and gap+1. Give opening starts (rows 1..7). Make a varied, meandering course from the left to the right with a route all the way through for a single-cell boat. It moves in four directions only. First gap starts at 2.",
+      "b": "Arrange four docks along an east-west shipping lane. A wall fills each of four consecutive columns. It has one two-cell opening in rows gap and gap+1. Give opening starts (rows 1..7). Make a varied, meandering course from the left to the right with a route all the way through for a single-cell boat. It moves in four directions only. First gap starts at 2. With no free columns between the walls, neighboring openings must overlap by at least one row. Keep each consecutive pair of gap starts within 1. Avoid a straight lane.",
+      "aResult": {
+        "raw": "{\"gap1\":2,\"gap2\":4,\"gap3\":6,\"gap4\":3}",
+        "parsed": {
+          "gap1": 2,
+          "gap2": 4,
+          "gap3": 6,
+          "gap4": 3
+        }
+      },
+      "bResult": {
+        "raw": "{\"gap1\":2,\"gap2\":3,\"gap3\":4,\"gap4\":5}",
+        "parsed": {
+          "gap1": 2,
+          "gap2": 3,
+          "gap3": 4,
+          "gap4": 5
+        }
+      }
+    },
+    {
+      "key": "canal",
+      "seed": 87,
+      "input": {
+        "first": 3
+      },
+      "fields": {
+        "gap1": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap2": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap3": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap4": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      },
+      "a": "Arrange four docks along an east-west shipping lane. A wall fills each of four consecutive columns. It has one two-cell opening in rows gap and gap+1. Give opening starts (rows 1..7). Make a varied, meandering course from the left to the right with a route all the way through for a single-cell boat. It moves in four directions only. First gap starts at 3.",
+      "b": "Arrange four docks along an east-west shipping lane. A wall fills each of four consecutive columns. It has one two-cell opening in rows gap and gap+1. Give opening starts (rows 1..7). Make a varied, meandering course from the left to the right with a route all the way through for a single-cell boat. It moves in four directions only. First gap starts at 3. With no free columns between the walls, neighboring openings must overlap by at least one row. Keep each consecutive pair of gap starts within 1. Avoid a straight lane.",
+      "aResult": {
+        "raw": "{\"gap1\":3,\"gap2\":5,\"gap3\":2,\"gap4\":6}",
+        "parsed": {
+          "gap1": 3,
+          "gap2": 5,
+          "gap3": 2,
+          "gap4": 6
+        }
+      },
+      "bResult": {
+        "raw": "{\"gap1\":3,\"gap2\":4,\"gap3\":5,\"gap4\":6}",
+        "parsed": {
+          "gap1": 3,
+          "gap2": 4,
+          "gap3": 5,
+          "gap4": 6
+        }
+      }
+    },
+    {
+      "key": "canal",
+      "seed": 101,
+      "input": {
+        "first": 4
+      },
+      "fields": {
+        "gap1": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap2": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap3": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap4": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      },
+      "a": "Arrange four docks along an east-west shipping lane. A wall fills each of four consecutive columns. It has one two-cell opening in rows gap and gap+1. Give opening starts (rows 1..7). Make a varied, meandering course from the left to the right with a route all the way through for a single-cell boat. It moves in four directions only. First gap starts at 4.",
+      "b": "Arrange four docks along an east-west shipping lane. A wall fills each of four consecutive columns. It has one two-cell opening in rows gap and gap+1. Give opening starts (rows 1..7). Make a varied, meandering course from the left to the right with a route all the way through for a single-cell boat. It moves in four directions only. First gap starts at 4. With no free columns between the walls, neighboring openings must overlap by at least one row. Keep each consecutive pair of gap starts within 1. Avoid a straight lane.",
+      "aResult": {
+        "raw": "{\"gap1\":4,\"gap2\":2,\"gap3\":5,\"gap4\":1}",
+        "parsed": {
+          "gap1": 4,
+          "gap2": 2,
+          "gap3": 5,
+          "gap4": 1
+        }
+      },
+      "bResult": {
+        "raw": "{\"gap1\":4,\"gap2\":5,\"gap3\":4,\"gap4\":5}",
+        "parsed": {
+          "gap1": 4,
+          "gap2": 5,
+          "gap3": 4,
+          "gap4": 5
+        }
+      }
+    },
+    {
+      "key": "canal",
+      "seed": 131,
+      "input": {
+        "first": 5
+      },
+      "fields": {
+        "gap1": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap2": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap3": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap4": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      },
+      "a": "Arrange four docks along an east-west shipping lane. A wall fills each of four consecutive columns. It has one two-cell opening in rows gap and gap+1. Give opening starts (rows 1..7). Make a varied, meandering course from the left to the right with a route all the way through for a single-cell boat. It moves in four directions only. First gap starts at 5.",
+      "b": "Arrange four docks along an east-west shipping lane. A wall fills each of four consecutive columns. It has one two-cell opening in rows gap and gap+1. Give opening starts (rows 1..7). Make a varied, meandering course from the left to the right with a route all the way through for a single-cell boat. It moves in four directions only. First gap starts at 5. With no free columns between the walls, neighboring openings must overlap by at least one row. Keep each consecutive pair of gap starts within 1. Avoid a straight lane.",
+      "aResult": {
+        "raw": "{\"gap1\":5,\"gap2\":3,\"gap3\":6,\"gap4\":2}",
+        "parsed": {
+          "gap1": 5,
+          "gap2": 3,
+          "gap3": 6,
+          "gap4": 2
+        }
+      },
+      "bResult": {
+        "raw": "{\"gap1\":5,\"gap2\":5,\"gap3\":6,\"gap4\":6}",
+        "parsed": {
+          "gap1": 5,
+          "gap2": 5,
+          "gap3": 6,
+          "gap4": 6
+        }
+      }
+    },
+    {
+      "key": "canal",
+      "seed": 157,
+      "input": {
+        "first": 6
+      },
+      "fields": {
+        "gap1": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap2": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap3": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap4": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      },
+      "a": "Arrange four docks along an east-west shipping lane. A wall fills each of four consecutive columns. It has one two-cell opening in rows gap and gap+1. Give opening starts (rows 1..7). Make a varied, meandering course from the left to the right with a route all the way through for a single-cell boat. It moves in four directions only. First gap starts at 6.",
+      "b": "Arrange four docks along an east-west shipping lane. A wall fills each of four consecutive columns. It has one two-cell opening in rows gap and gap+1. Give opening starts (rows 1..7). Make a varied, meandering course from the left to the right with a route all the way through for a single-cell boat. It moves in four directions only. First gap starts at 6. With no free columns between the walls, neighboring openings must overlap by at least one row. Keep each consecutive pair of gap starts within 1. Avoid a straight lane.",
+      "aResult": {
+        "raw": "{\"gap1\":6,\"gap2\":3,\"gap3\":5,\"gap4\":2}",
+        "parsed": {
+          "gap1": 6,
+          "gap2": 3,
+          "gap3": 5,
+          "gap4": 2
+        }
+      },
+      "bResult": {
+        "raw": "{\"gap1\":6,\"gap2\":6,\"gap3\":5,\"gap4\":4}",
+        "parsed": {
+          "gap1": 6,
+          "gap2": 6,
+          "gap3": 5,
+          "gap4": 4
+        }
+      }
+    },
+    {
+      "key": "canal",
+      "seed": 173,
+      "input": {
+        "first": 7
+      },
+      "fields": {
+        "gap1": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap2": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap3": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap4": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      },
+      "a": "Arrange four docks along an east-west shipping lane. A wall fills each of four consecutive columns. It has one two-cell opening in rows gap and gap+1. Give opening starts (rows 1..7). Make a varied, meandering course from the left to the right with a route all the way through for a single-cell boat. It moves in four directions only. First gap starts at 7.",
+      "b": "Arrange four docks along an east-west shipping lane. A wall fills each of four consecutive columns. It has one two-cell opening in rows gap and gap+1. Give opening starts (rows 1..7). Make a varied, meandering course from the left to the right with a route all the way through for a single-cell boat. It moves in four directions only. First gap starts at 7. With no free columns between the walls, neighboring openings must overlap by at least one row. Keep each consecutive pair of gap starts within 1. Avoid a straight lane.",
+      "aResult": {
+        "raw": "{\"gap1\":7,\"gap2\":3,\"gap3\":5,\"gap4\":2}",
+        "parsed": {
+          "gap1": 7,
+          "gap2": 3,
+          "gap3": 5,
+          "gap4": 2
+        }
+      },
+      "bResult": {
+        "raw": "{\"gap1\":7,\"gap2\":6,\"gap3\":5,\"gap4\":4}",
+        "parsed": {
+          "gap1": 7,
+          "gap2": 6,
+          "gap3": 5,
+          "gap4": 4
+        }
+      }
+    },
+    {
+      "key": "canal",
+      "seed": 191,
+      "input": {
+        "first": 1
+      },
+      "fields": {
+        "gap1": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap2": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap3": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "gap4": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      },
+      "a": "Arrange four docks along an east-west shipping lane. A wall fills each of four consecutive columns. It has one two-cell opening in rows gap and gap+1. Give opening starts (rows 1..7). Make a varied, meandering course from the left to the right with a route all the way through for a single-cell boat. It moves in four directions only. First gap starts at 1.",
+      "b": "Arrange four docks along an east-west shipping lane. A wall fills each of four consecutive columns. It has one two-cell opening in rows gap and gap+1. Give opening starts (rows 1..7). Make a varied, meandering course from the left to the right with a route all the way through for a single-cell boat. It moves in four directions only. First gap starts at 1. With no free columns between the walls, neighboring openings must overlap by at least one row. Keep each consecutive pair of gap starts within 1. Avoid a straight lane.",
+      "aResult": {
+        "raw": "{\"gap1\":1,\"gap2\":3,\"gap3\":5,\"gap4\":7}",
+        "parsed": {
+          "gap1": 1,
+          "gap2": 3,
+          "gap3": 5,
+          "gap4": 7
+        }
+      },
+      "bResult": {
+        "raw": "{\"gap1\":1,\"gap2\":2,\"gap3\":3,\"gap4\":4}",
+        "parsed": {
+          "gap1": 1,
+          "gap2": 2,
+          "gap3": 3,
+          "gap4": 4
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "before": {
+    "side": 2048,
+    "png_bytes": 21489,
+    "rgba8_bytes": 16777216,
+    "full_chain_bytes": 22369620
+  },
+  "after": {
+    "side": 512,
+    "png_bytes": 3011,
+    "rgba8_bytes": 1048576,
+    "full_chain_bytes": 1398100
+  },
+  "changed_pixels_128px": 170,
+  "changed_channels_128px": 507
+}

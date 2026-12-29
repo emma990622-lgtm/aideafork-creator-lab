@@ -1,0 +1,246 @@
+{
+  "trials": [
+    {
+      "seed": 41,
+      "variant": "base",
+      "raw": {
+        "warning": 6,
+        "swing": 5,
+        "briefHold": 2,
+        "recovery": 8
+      },
+      "frames": 21,
+      "passes": false,
+      "projected": {
+        "warning": 6,
+        "swing": 5,
+        "briefHold": 2,
+        "recovery": 27
+      },
+      "corrected_pass": false
+    },
+    {
+      "seed": 41,
+      "variant": "brief",
+      "raw": {
+        "warning": 18,
+        "swing": 3,
+        "briefHold": 2,
+        "recovery": 14
+      },
+      "frames": 37,
+      "passes": false,
+      "projected": {
+        "warning": 18,
+        "swing": 3,
+        "briefHold": 2,
+        "recovery": 17
+      },
+      "corrected_pass": true
+    },
+    {
+      "seed": 63,
+      "variant": "base",
+      "raw": {
+        "warning": 8,
+        "swing": 5,
+        "briefHold": 2,
+        "recovery": 10
+      },
+      "frames": 25,
+      "passes": false,
+      "projected": {
+        "warning": 8,
+        "swing": 5,
+        "briefHold": 2,
+        "recovery": 25
+      },
+      "corrected_pass": false
+    },
+    {
+      "seed": 63,
+      "variant": "brief",
+      "raw": {
+        "warning": 18,
+        "swing": 3,
+        "briefHold": 2,
+        "recovery": 14
+      },
+      "frames": 37,
+      "passes": false,
+      "projected": {
+        "warning": 18,
+        "swing": 3,
+        "briefHold": 2,
+        "recovery": 17
+      },
+      "corrected_pass": true
+    },
+    {
+      "seed": 87,
+      "variant": "base",
+      "raw": {
+        "warning": 8,
+        "swing": 5,
+        "briefHold": 2,
+        "recovery": 10
+      },
+      "frames": 25,
+      "passes": false,
+      "projected": {
+        "warning": 8,
+        "swing": 5,
+        "briefHold": 2,
+        "recovery": 25
+      },
+      "corrected_pass": false
+    },
+    {
+      "seed": 87,
+      "variant": "brief",
+      "raw": {
+        "warning": 18,
+        "swing": 3,
+        "briefHold": 2,
+        "recovery": 14
+      },
+      "frames": 37,
+      "passes": false,
+      "projected": {
+        "warning": 18,
+        "swing": 3,
+        "briefHold": 2,
+        "recovery": 17
+      },
+      "corrected_pass": true
+    },
+    {
+      "seed": 101,
+      "variant": "base",
+      "raw": {
+        "warning": 8,
+        "swing": 5,
+        "briefHold": 2,
+        "recovery": 10
+      },
+      "frames": 25,
+      "passes": false,
+      "projected": {
+        "warning": 8,
+        "swing": 5,
+        "briefHold": 2,
+        "recovery": 25
+      },
+      "corrected_pass": false
+    },
+    {
+      "seed": 101,
+      "variant": "brief",
+      "raw": {
+        "warning": 18,
+        "swing": 3,
+        "briefHold": 2,
+        "recovery": 10
+      },
+      "frames": 33,
+      "passes": false,
+      "projected": {
+        "warning": 18,
+        "swing": 3,
+        "briefHold": 2,
+        "recovery": 17
+      },
+      "corrected_pass": true
+    },
+    {
+      "seed": 131,
+      "variant": "base",
+      "raw": {
+        "warning": 8,
+        "swing": 5,
+        "briefHold": 2,
+        "recovery": 10
+      },
+      "frames": 25,
+      "passes": false,
+      "projected": {
+        "warning": 8,
+        "swing": 5,
+        "briefHold": 2,
+        "recovery": 25
+      },
+      "corrected_pass": false
+    },
+    {
+      "seed": 131,
+      "variant": "brief",
+      "raw": {
+        "warning": 18,
+        "swing": 3,
+        "briefHold": 2,
+        "recovery": 10
+      },
+      "frames": 33,
+      "passes": false,
+      "projected": {
+        "warning": 18,
+        "swing": 3,
+        "briefHold": 2,
+        "recovery": 17
+      },
+      "corrected_pass": true
+    },
+    {
+      "seed": 157,
+      "variant": "base",
+      "raw": {
+        "warning": 8,
+        "swing": 5,
+        "briefHold": 2,
+        "recovery": 10
+      },
+      "frames": 25,
+      "passes": false,
+      "projected": {
+        "warning": 8,
+        "swing": 5,
+        "briefHold": 2,
+        "recovery": 25
+      },
+      "corrected_pass": false
+    },
+    {
+      "seed": 157,
+      "variant": "brief",
+      "raw": {
+        "warning": 18,
+        "swing": 3,
+        "briefHold": 2,
+        "recovery": 14
+      },
+      "frames": 37,
+      "passes": false,
+      "projected": {
+        "warning": 18,
+        "swing": 3,
+        "briefHold": 2,
+        "recovery": 17
+      },
+      "corrected_pass": true
+    }
+  ],
+  "preview": [
+    {
+      "warning": 6,
+      "swing": 5,
+      "briefHold": 2,
+      "recovery": 8
+    },
+    {
+      "warning": 18,
+      "swing": 3,
+      "briefHold": 2,
+      "recovery": 17
+    }
+  ]
+}

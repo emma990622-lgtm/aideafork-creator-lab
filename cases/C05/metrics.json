@@ -1,0 +1,16 @@
+{
+  "before": {
+    "cue_minus_music_dB": -16.15,
+    "seconds": 5.0,
+    "peak_dBFS": -3.35,
+    "lufs": -16.32
+  },
+  "after": {
+    "cue_minus_music_dB": -7.15,
+    "seconds": 5.0,
+    "peak_dBFS": -3.35,
+    "lufs": -16.71
+  },
+  "cue_s": 1.75,
+  "common_gain_dB": 2.89
+}

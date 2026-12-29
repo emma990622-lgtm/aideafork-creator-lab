@@ -1,0 +1,26 @@
+{
+  "before": {
+    "size": [
+      1254,
+      1254
+    ],
+    "rgb_colors": 216104,
+    "mixed_cells_32": 334
+  },
+  "after": {
+    "size": [
+      1254,
+      1254
+    ],
+    "rgb_colors": 28373,
+    "mixed_cells_32": 266
+  },
+  "native": {
+    "size": [
+      32,
+      32
+    ],
+    "rgb_colors": 8,
+    "mixed_cells_32": 0
+  }
+}

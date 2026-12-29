@@ -1,0 +1,18 @@
+{
+  "before": {
+    "stereo_correlation": -0.8415,
+    "mono_minus_stereo_RMS_dB": -10.64,
+    "seconds": 1.8,
+    "peak_dBFS": -14.02,
+    "lufs": -24.4
+  },
+  "after": {
+    "stereo_correlation": 0.8415,
+    "mono_minus_stereo_RMS_dB": -0.39,
+    "seconds": 1.8,
+    "peak_dBFS": -3.35,
+    "lufs": -13.38
+  },
+  "controlled_polarity_error": true,
+  "common_gain_dB": 2.14
+}

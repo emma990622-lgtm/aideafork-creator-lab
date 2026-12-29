@@ -1,0 +1,32 @@
+{
+  "before": {
+    "mesh_count": 109,
+    "triangles": 39932,
+    "lowest_mm": 0.0,
+    "case_radius_mm": 5,
+    "roughness": {
+      "satin": 0.6,
+      "brass": 0.75,
+      "rubber": 0.45
+    }
+  },
+  "after": {
+    "mesh_count": 109,
+    "triangles": 39932,
+    "lowest_mm": 0.0,
+    "case_radius_mm": 5,
+    "roughness": {
+      "satin": 0.45,
+      "brass": 0.2,
+      "rubber": 0.75
+    }
+  },
+  "brief_pass": {
+    "base": [],
+    "brief": [
+      41,
+      87,
+      101
+    ]
+  }
+}

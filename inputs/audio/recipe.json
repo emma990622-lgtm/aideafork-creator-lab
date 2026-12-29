@@ -1,0 +1,161 @@
+{
+  "harbor-a": {
+    "seconds": 12,
+    "seed": 731284,
+    "caption": {
+      "description": "Original instrumental for a little seaside workshop game at 120 BPM in A minor, mellow plucked nylon strings, warm bass and a light shaker. A quiet entrance, then a cheerful lift with bright wooden mallets, then a calm ending. No voice."
+    }
+  },
+  "harbor-b": {
+    "seconds": 12,
+    "seed": 731284,
+    "caption": {
+      "description": "Original instrumental for a little seaside workshop game at 120 BPM in A minor, mellow plucked nylon strings, warm bass and a light shaker. A quiet entrance, then a cheerful lift with bright wooden mallets, then a calm ending. No voice."
+    },
+    "sections": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "Quiet opening",
+        "description": "Sparse, very soft nylon guitar notes by themselves in a small room. Leave space between notes."
+      },
+      {
+        "start": 4,
+        "end": 8,
+        "label": "Lift",
+        "description": "On the downbeat exactly here, jump much louder into a hook with bright wooden mallets, a warm bass pulse and a crisp loud shaker playing sixteenths."
+      },
+      {
+        "start": 8,
+        "end": 12,
+        "label": "Landing",
+        "description": "Drop out the percussion, bass and mallets together. Return to the quiet guitar from the opening. Its final chord decays to silence."
+      }
+    ]
+  },
+  "bay-a": {
+    "seconds": 12,
+    "seed": 56082,
+    "caption": {
+      "description": "Original instrumental for a little seaside workshop game at 120 BPM in A minor, mellow plucked nylon strings, warm bass and a light shaker. A quiet entrance, then a cheerful lift with bright wooden mallets, then a calm ending. No voice."
+    }
+  },
+  "bay-b": {
+    "seconds": 12,
+    "seed": 56082,
+    "caption": {
+      "description": "Original instrumental for a little seaside workshop game at 120 BPM in A minor, mellow plucked nylon strings, warm bass and a light shaker. A quiet entrance, then a cheerful lift with bright wooden mallets, then a calm ending. No voice."
+    },
+    "sections": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "Quiet opening",
+        "description": "Sparse, very soft nylon guitar notes by themselves in a small room. Leave space between notes."
+      },
+      {
+        "start": 4,
+        "end": 8,
+        "label": "Lift",
+        "description": "On the downbeat exactly here, jump much louder into a hook with bright wooden mallets, a warm bass pulse and a crisp loud shaker playing sixteenths."
+      },
+      {
+        "start": 8,
+        "end": 12,
+        "label": "Landing",
+        "description": "Drop out the percussion, bass and mallets together. Return to the quiet guitar from the opening. Its final chord decays to silence."
+      }
+    ]
+  },
+  "dock-a": {
+    "seconds": 12,
+    "seed": 812307,
+    "caption": {
+      "description": "Original instrumental for a little seaside workshop game at 120 BPM in A minor, mellow plucked nylon strings, warm bass and a light shaker. A quiet entrance, then a cheerful lift with bright wooden mallets, then a calm ending. No voice."
+    }
+  },
+  "dock-b": {
+    "seconds": 12,
+    "seed": 812307,
+    "caption": {
+      "description": "Original instrumental for a little seaside workshop game at 120 BPM in A minor, mellow plucked nylon strings, warm bass and a light shaker. A quiet entrance, then a cheerful lift with bright wooden mallets, then a calm ending. No voice."
+    },
+    "sections": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "Quiet opening",
+        "description": "Sparse, very soft nylon guitar notes by themselves in a small room. Leave space between notes."
+      },
+      {
+        "start": 4,
+        "end": 8,
+        "label": "Lift",
+        "description": "On the downbeat exactly here, jump much louder into a hook with bright wooden mallets, a warm bass pulse and a crisp loud shaker playing sixteenths."
+      },
+      {
+        "start": 8,
+        "end": 12,
+        "label": "Landing",
+        "description": "Drop out the percussion, bass and mallets together. Return to the quiet guitar from the opening. Its final chord decays to silence."
+      }
+    ]
+  },
+  "step": {
+    "seconds": 4.8,
+    "seed": 640173,
+    "caption": {
+      "description": "Foley recording from close to an old wooden pier. Four separate natural soft leather boot footfalls on dry planks, varied creak and attack. Single walking person stepping slowly once per second. Dry isolated impacts with quiet gaps and the last tail decaying fully. No water, music or ambience."
+    }
+  },
+  "bell": {
+    "seconds": 1.8,
+    "seed": 150889,
+    "caption": {
+      "description": "A single crisp, bright, friendly game interaction chime. Two very fast ascending glassy bell taps starting immediately, with short clear high overtones and a warm wooden click under them, tail fading entirely to silence. Isolated, centered, dry."
+    }
+  },
+  "shore": {
+    "seconds": 9,
+    "seed": 78312,
+    "caption": {
+      "description": "Seamless steady natural stereo ambience beside a quiet pebbly shoreline of a small harbor. Continuous soft lapping waves, gentle small splashes and gravel texture. No music, voices, birds or motors. No fade, consistent tone from the first to last millisecond."
+    }
+  },
+  "beat": {
+    "seconds": 8,
+    "seed": 42086,
+    "caption": {
+      "description": "Metronome-tight, 120 BPM, exactly four bars of four beats. Sixteen evenly spaced quarter notes on one acoustic wood block, beginning immediately on the downbeat at 0, then 0.50, 1.00 and every half second. Warm dry pitched wood, very short decay. Unaccompanied isolated instrument with silence in the gaps, all beats equally loud. No swing, no fill, no other sound."
+    }
+  },
+  "signature": {
+    "seconds": 3.2,
+    "seed": 84902,
+    "caption": {
+      "description": "Short four-note ascending audio logo for a tiny boat workshop, on one soft, pure bell-like electric piano, very dry, no chords or background. Exactly A4, C5, E5 then A5 ringing out as four discrete short bright notes."
+    },
+    "sections": [
+      {
+        "start": 0,
+        "end": 0.6,
+        "description": "First single note A4 (440 Hz), immediately, decay."
+      },
+      {
+        "start": 0.6,
+        "end": 1.2,
+        "description": "Second single note C5 (523 Hz), decay."
+      },
+      {
+        "start": 1.2,
+        "end": 1.8,
+        "description": "Third single note E5 (659 Hz), decay."
+      },
+      {
+        "start": 1.8,
+        "end": 3.2,
+        "description": "Final note A5 (880 Hz), a smooth sustained high bell and a clean fade to silence."
+      }
+    ]
+  }
+}

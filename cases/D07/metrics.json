@@ -1,0 +1,88 @@
+{
+  "trials": [
+    {
+      "seed": 41,
+      "variant": "base",
+      "label": "repair",
+      "width": 42,
+      "pass": false
+    },
+    {
+      "seed": 41,
+      "variant": "brief",
+      "label": "Repair (8)",
+      "width": 61,
+      "pass": true
+    },
+    {
+      "seed": 63,
+      "variant": "base",
+      "label": "repair",
+      "width": 42,
+      "pass": false
+    },
+    {
+      "seed": 63,
+      "variant": "brief",
+      "label": "Repair (8)",
+      "width": 61,
+      "pass": true
+    },
+    {
+      "seed": 87,
+      "variant": "base",
+      "label": "repair",
+      "width": 42,
+      "pass": false
+    },
+    {
+      "seed": 87,
+      "variant": "brief",
+      "label": "Repair (8)",
+      "width": 61,
+      "pass": true
+    },
+    {
+      "seed": 101,
+      "variant": "base",
+      "label": "repair",
+      "width": 42,
+      "pass": false
+    },
+    {
+      "seed": 101,
+      "variant": "brief",
+      "label": "Repair (8)",
+      "width": 61,
+      "pass": true
+    },
+    {
+      "seed": 131,
+      "variant": "base",
+      "label": "repair",
+      "width": 42,
+      "pass": false
+    },
+    {
+      "seed": 131,
+      "variant": "brief",
+      "label": "Repair (8)",
+      "width": 61,
+      "pass": true
+    },
+    {
+      "seed": 157,
+      "variant": "base",
+      "label": "repair",
+      "width": 42,
+      "pass": false
+    },
+    {
+      "seed": 157,
+      "variant": "brief",
+      "label": "Repair (8)",
+      "width": 61,
+      "pass": true
+    }
+  ]
+}

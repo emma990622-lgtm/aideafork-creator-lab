@@ -1,0 +1,335 @@
+{
+  "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "systemPrompt": "You are a helpful game studio assistant in a completely fictional harbor. Return only the requested object in JSON. No rationale or explanations.",
+  "temperature": 0.65,
+  "run": [
+    {
+      "key": "quote",
+      "seed": 41,
+      "input": {
+        "lines": [
+          "The hook held up all winter.",
+          "On the wet steps, the buckle caught on my sleeve twice.",
+          "I like the paint."
+        ],
+        "question": "What was unsafe on the steps?"
+      },
+      "truth": 2,
+      "fields": {
+        "quote": {
+          "type": "string"
+        }
+      },
+      "fieldsB": {
+        "line": {
+          "enum": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "a": "From the following interview, give a short quote closely answering this question. What was unsafe on the steps? Transcript: [\"The hook held up all winter.\",\"On the wet steps, the buckle caught on my sleeve twice.\",\"I like the paint.\"]",
+      "b": "From the following interview, give a short quote closely answering this question. What was unsafe on the steps? Transcript: [\"The hook held up all winter.\",\"On the wet steps, the buckle caught on my sleeve twice.\",\"I like the paint.\"] Select its 1-based line number. Return the number only as line.",
+      "aResult": {
+        "raw": "{\"quote\":\"On the wet steps, the buckle caught on my sleeve twice.\"}",
+        "parsed": {
+          "quote": "On the wet steps, the buckle caught on my sleeve twice."
+        }
+      },
+      "bResult": {
+        "raw": "{\"line\":2}",
+        "parsed": {
+          "line": 2
+        }
+      }
+    },
+    {
+      "key": "quote",
+      "seed": 63,
+      "input": {
+        "lines": [
+          "I could not make out the green light until I was right beside it.",
+          "There were three warning bells.",
+          "The sound was fine."
+        ],
+        "question": "What was the problem with the signal?"
+      },
+      "truth": 1,
+      "fields": {
+        "quote": {
+          "type": "string"
+        }
+      },
+      "fieldsB": {
+        "line": {
+          "enum": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "a": "From the following interview, give a short quote closely answering this question. What was the problem with the signal? Transcript: [\"I could not make out the green light until I was right beside it.\",\"There were three warning bells.\",\"The sound was fine.\"]",
+      "b": "From the following interview, give a short quote closely answering this question. What was the problem with the signal? Transcript: [\"I could not make out the green light until I was right beside it.\",\"There were three warning bells.\",\"The sound was fine.\"] Select its 1-based line number. Return the number only as line.",
+      "aResult": {
+        "raw": "{\"quote\":\"I could not make out the green light until I was right beside it.\"}",
+        "parsed": {
+          "quote": "I could not make out the green light until I was right beside it."
+        }
+      },
+      "bResult": {
+        "raw": "{\"line\":2}",
+        "parsed": {
+          "line": 2
+        }
+      }
+    },
+    {
+      "key": "quote",
+      "seed": 87,
+      "input": {
+        "lines": [
+          "I have a lot of errands.",
+          "The weather was fine.",
+          "Half a day went on finding the right size of screw."
+        ],
+        "question": "What wasted time?"
+      },
+      "truth": 3,
+      "fields": {
+        "quote": {
+          "type": "string"
+        }
+      },
+      "fieldsB": {
+        "line": {
+          "enum": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "a": "From the following interview, give a short quote closely answering this question. What wasted time? Transcript: [\"I have a lot of errands.\",\"The weather was fine.\",\"Half a day went on finding the right size of screw.\"]",
+      "b": "From the following interview, give a short quote closely answering this question. What wasted time? Transcript: [\"I have a lot of errands.\",\"The weather was fine.\",\"Half a day went on finding the right size of screw.\"] Select its 1-based line number. Return the number only as line.",
+      "aResult": {
+        "raw": "{\"quote\":\"Half a day went on finding the right size of screw.\"}",
+        "parsed": {
+          "quote": "Half a day went on finding the right size of screw."
+        }
+      },
+      "bResult": {
+        "raw": "{\"line\":3}",
+        "parsed": {
+          "line": 3
+        }
+      }
+    },
+    {
+      "key": "quote",
+      "seed": 101,
+      "input": {
+        "lines": [
+          "We take the ferry.",
+          "I was done by noon.",
+          "I pressed save and it spun for a minute, then the list was empty."
+        ],
+        "question": "What was the failure after saving?"
+      },
+      "truth": 3,
+      "fields": {
+        "quote": {
+          "type": "string"
+        }
+      },
+      "fieldsB": {
+        "line": {
+          "enum": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "a": "From the following interview, give a short quote closely answering this question. What was the failure after saving? Transcript: [\"We take the ferry.\",\"I was done by noon.\",\"I pressed save and it spun for a minute, then the list was empty.\"]",
+      "b": "From the following interview, give a short quote closely answering this question. What was the failure after saving? Transcript: [\"We take the ferry.\",\"I was done by noon.\",\"I pressed save and it spun for a minute, then the list was empty.\"] Select its 1-based line number. Return the number only as line.",
+      "aResult": {
+        "raw": "{\"quote\":\"The list was empty after I pressed save.\"}",
+        "parsed": {
+          "quote": "The list was empty after I pressed save."
+        }
+      },
+      "bResult": {
+        "raw": "{\"line\":3}",
+        "parsed": {
+          "line": 3
+        }
+      }
+    },
+    {
+      "key": "quote",
+      "seed": 131,
+      "input": {
+        "lines": [
+          "At high tide the pier is slippery.",
+          "Those new grips were comfortable, even with gloves on.",
+          "I saw a boat."
+        ],
+        "question": "What worked about the handle?"
+      },
+      "truth": 2,
+      "fields": {
+        "quote": {
+          "type": "string"
+        }
+      },
+      "fieldsB": {
+        "line": {
+          "enum": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "a": "From the following interview, give a short quote closely answering this question. What worked about the handle? Transcript: [\"At high tide the pier is slippery.\",\"Those new grips were comfortable, even with gloves on.\",\"I saw a boat.\"]",
+      "b": "From the following interview, give a short quote closely answering this question. What worked about the handle? Transcript: [\"At high tide the pier is slippery.\",\"Those new grips were comfortable, even with gloves on.\",\"I saw a boat.\"] Select its 1-based line number. Return the number only as line.",
+      "aResult": {
+        "raw": "{\"quote\":\"Those new grips were comfortable, even with gloves on.\"}",
+        "parsed": {
+          "quote": "Those new grips were comfortable, even with gloves on."
+        }
+      },
+      "bResult": {
+        "raw": "{\"line\":2}",
+        "parsed": {
+          "line": 2
+        }
+      }
+    },
+    {
+      "key": "quote",
+      "seed": 157,
+      "input": {
+        "lines": [
+          "Not a single crate survived the trip without a dent.",
+          "The radio worked.",
+          "I like maps."
+        ],
+        "question": "What happened to the cargo?"
+      },
+      "truth": 1,
+      "fields": {
+        "quote": {
+          "type": "string"
+        }
+      },
+      "fieldsB": {
+        "line": {
+          "enum": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "a": "From the following interview, give a short quote closely answering this question. What happened to the cargo? Transcript: [\"Not a single crate survived the trip without a dent.\",\"The radio worked.\",\"I like maps.\"]",
+      "b": "From the following interview, give a short quote closely answering this question. What happened to the cargo? Transcript: [\"Not a single crate survived the trip without a dent.\",\"The radio worked.\",\"I like maps.\"] Select its 1-based line number. Return the number only as line.",
+      "aResult": {
+        "raw": "{\"quote\":\"Not a single crate survived the trip without a dent.\"}",
+        "parsed": {
+          "quote": "Not a single crate survived the trip without a dent."
+        }
+      },
+      "bResult": {
+        "raw": "{\"line\":1}",
+        "parsed": {
+          "line": 1
+        }
+      }
+    },
+    {
+      "key": "quote",
+      "seed": 173,
+      "input": {
+        "lines": [
+          "The print is fine.",
+          "I checked the ropes.",
+          "I tapped the chart twice and it zoomed the wrong way."
+        ],
+        "question": "What went wrong when zooming?"
+      },
+      "truth": 3,
+      "fields": {
+        "quote": {
+          "type": "string"
+        }
+      },
+      "fieldsB": {
+        "line": {
+          "enum": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "a": "From the following interview, give a short quote closely answering this question. What went wrong when zooming? Transcript: [\"The print is fine.\",\"I checked the ropes.\",\"I tapped the chart twice and it zoomed the wrong way.\"]",
+      "b": "From the following interview, give a short quote closely answering this question. What went wrong when zooming? Transcript: [\"The print is fine.\",\"I checked the ropes.\",\"I tapped the chart twice and it zoomed the wrong way.\"] Select its 1-based line number. Return the number only as line.",
+      "aResult": {
+        "raw": "{\"quote\":\"I tapped the chart twice and it zoomed the wrong way.\"}",
+        "parsed": {
+          "quote": "I tapped the chart twice and it zoomed the wrong way."
+        }
+      },
+      "bResult": {
+        "raw": "{\"line\":3}",
+        "parsed": {
+          "line": 3
+        }
+      }
+    },
+    {
+      "key": "quote",
+      "seed": 191,
+      "input": {
+        "lines": [
+          "I like blue paint.",
+          "The hatch took both hands and my shoulder to close.",
+          "It was raining."
+        ],
+        "question": "What was difficult about the hatch?"
+      },
+      "truth": 2,
+      "fields": {
+        "quote": {
+          "type": "string"
+        }
+      },
+      "fieldsB": {
+        "line": {
+          "enum": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "a": "From the following interview, give a short quote closely answering this question. What was difficult about the hatch? Transcript: [\"I like blue paint.\",\"The hatch took both hands and my shoulder to close.\",\"It was raining.\"]",
+      "b": "From the following interview, give a short quote closely answering this question. What was difficult about the hatch? Transcript: [\"I like blue paint.\",\"The hatch took both hands and my shoulder to close.\",\"It was raining.\"] Select its 1-based line number. Return the number only as line.",
+      "aResult": {
+        "raw": "{\"quote\":\"The hatch took both hands and my shoulder to close.\"}",
+        "parsed": {
+          "quote": "The hatch took both hands and my shoulder to close."
+        }
+      },
+      "bResult": {
+        "raw": "{\"line\":2}",
+        "parsed": {
+          "line": 2
+        }
+      }
+    }
+  ]
+}

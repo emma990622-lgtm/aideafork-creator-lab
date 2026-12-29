@@ -1,0 +1,191 @@
+{
+  "source": {
+    "axis_40": 299,
+    "axis_0": 891,
+    "absolute_max": 0.216,
+    "rows": [
+      {
+        "month": "Jan",
+        "expected": 12,
+        "top_y": 711,
+        "estimated": 12.162,
+        "absolute_error": 0.162
+      },
+      {
+        "month": "Feb",
+        "expected": 27,
+        "top_y": 492,
+        "estimated": 26.959,
+        "absolute_error": 0.041
+      },
+      {
+        "month": "Mar",
+        "expected": 19,
+        "top_y": 608,
+        "estimated": 19.122,
+        "absolute_error": 0.122
+      },
+      {
+        "month": "Apr",
+        "expected": 31,
+        "top_y": 429,
+        "estimated": 31.216,
+        "absolute_error": 0.216
+      },
+      {
+        "month": "May",
+        "expected": 15,
+        "top_y": 669,
+        "estimated": 15,
+        "absolute_error": 0
+      },
+      {
+        "month": "Jun",
+        "expected": 36,
+        "top_y": 359,
+        "estimated": 35.946,
+        "absolute_error": 0.054
+      },
+      {
+        "month": "Jul",
+        "expected": 22,
+        "top_y": 564,
+        "estimated": 22.095,
+        "absolute_error": 0.095
+      },
+      {
+        "month": "Aug",
+        "expected": 24,
+        "top_y": 533,
+        "estimated": 24.189,
+        "absolute_error": 0.189
+      }
+    ]
+  },
+  "before": {
+    "axis_40": 299,
+    "axis_0": 891,
+    "absolute_max": 0.257,
+    "rows": [
+      {
+        "month": "Jan",
+        "expected": 12,
+        "top_y": 711,
+        "estimated": 12.162,
+        "absolute_error": 0.162
+      },
+      {
+        "month": "Feb",
+        "expected": 27,
+        "top_y": 492,
+        "estimated": 26.959,
+        "absolute_error": 0.041
+      },
+      {
+        "month": "Mar",
+        "expected": 19,
+        "top_y": 608,
+        "estimated": 19.122,
+        "absolute_error": 0.122
+      },
+      {
+        "month": "Apr",
+        "expected": 31,
+        "top_y": 429,
+        "estimated": 31.216,
+        "absolute_error": 0.216
+      },
+      {
+        "month": "May",
+        "expected": 34,
+        "top_y": 384,
+        "estimated": 34.257,
+        "absolute_error": 0.257
+      },
+      {
+        "month": "Jun",
+        "expected": 18,
+        "top_y": 624,
+        "estimated": 18.041,
+        "absolute_error": 0.041
+      },
+      {
+        "month": "Jul",
+        "expected": 22,
+        "top_y": 563,
+        "estimated": 22.162,
+        "absolute_error": 0.162
+      },
+      {
+        "month": "Aug",
+        "expected": 24,
+        "top_y": 533,
+        "estimated": 24.189,
+        "absolute_error": 0.189
+      }
+    ]
+  },
+  "after": {
+    "axis_40": 292,
+    "axis_0": 892,
+    "absolute_max": 0,
+    "rows": [
+      {
+        "month": "Jan",
+        "expected": 12,
+        "top_y": 712,
+        "estimated": 12,
+        "absolute_error": 0
+      },
+      {
+        "month": "Feb",
+        "expected": 27,
+        "top_y": 487,
+        "estimated": 27,
+        "absolute_error": 0
+      },
+      {
+        "month": "Mar",
+        "expected": 19,
+        "top_y": 607,
+        "estimated": 19,
+        "absolute_error": 0
+      },
+      {
+        "month": "Apr",
+        "expected": 31,
+        "top_y": 427,
+        "estimated": 31,
+        "absolute_error": 0
+      },
+      {
+        "month": "May",
+        "expected": 34,
+        "top_y": 382,
+        "estimated": 34,
+        "absolute_error": 0
+      },
+      {
+        "month": "Jun",
+        "expected": 18,
+        "top_y": 622,
+        "estimated": 18,
+        "absolute_error": 0
+      },
+      {
+        "month": "Jul",
+        "expected": 22,
+        "top_y": 562,
+        "estimated": 22,
+        "absolute_error": 0
+      },
+      {
+        "month": "Aug",
+        "expected": 24,
+        "top_y": 532,
+        "estimated": 24,
+        "absolute_error": 0
+      }
+    ]
+  }
+}

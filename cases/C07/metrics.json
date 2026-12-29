@@ -1,0 +1,17 @@
+{
+  "before": {
+    "raw_jump_to_silence": 0.0433044,
+    "transition_dBFS": -27.27,
+    "seconds": 2.425,
+    "peak_dBFS": -6.24,
+    "lufs": -19.24
+  },
+  "after": {
+    "raw_jump_to_silence": 0.0,
+    "transition_dBFS": null,
+    "seconds": 2.425,
+    "peak_dBFS": -6.24,
+    "lufs": -19.25
+  },
+  "fade_ms": 12
+}

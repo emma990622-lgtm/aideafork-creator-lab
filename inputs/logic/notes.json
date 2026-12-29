@@ -1,0 +1,423 @@
+{
+  "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "systemPrompt": "You are a helpful game studio assistant in a completely fictional harbor. Return only the requested object in JSON. No rationale or explanations.",
+  "temperature": 0.65,
+  "run": [
+    {
+      "key": "notes",
+      "seed": 41,
+      "input": {
+        "text": "Mira will check the crane. We still need someone to paint the hull.",
+        "task": "paint the hull"
+      },
+      "truth": null,
+      "fields": {
+        "owner": {
+          "enum": [
+            "Mira",
+            "Noel",
+            "Ravi",
+            "Lena",
+            "Jin",
+            "Sora",
+            "Ana",
+            "Ivo"
+          ]
+        }
+      },
+      "fieldsB": {
+        "owner": {
+          "enum": [
+            "Mira",
+            "Noel",
+            "Ravi",
+            "Lena",
+            "Jin",
+            "Sora",
+            "Ana",
+            "Ivo",
+            "unassigned"
+          ]
+        }
+      },
+      "a": "Return the task owner from this note. Task: paint the hull. Note: Mira will check the crane. We still need someone to paint the hull.",
+      "b": "Return the task owner from this note. Task: paint the hull. Note: Mira will check the crane. We still need someone to paint the hull. Use unassigned for anything without an explicit acceptance or commitment. Suggestions and questions do not count.",
+      "aResult": {
+        "raw": "{\"owner\":\"Ravi\"}",
+        "parsed": {
+          "owner": "Ravi"
+        }
+      },
+      "bResult": {
+        "raw": "{\"owner\":\"unassigned\"}",
+        "parsed": {
+          "owner": "unassigned"
+        }
+      }
+    },
+    {
+      "key": "notes",
+      "seed": 63,
+      "input": {
+        "text": "Noel asked whether Ivo might take the radio to the workshop. No one committed.",
+        "task": "take the radio to the workshop"
+      },
+      "truth": null,
+      "fields": {
+        "owner": {
+          "enum": [
+            "Mira",
+            "Noel",
+            "Ravi",
+            "Lena",
+            "Jin",
+            "Sora",
+            "Ana",
+            "Ivo"
+          ]
+        }
+      },
+      "fieldsB": {
+        "owner": {
+          "enum": [
+            "Mira",
+            "Noel",
+            "Ravi",
+            "Lena",
+            "Jin",
+            "Sora",
+            "Ana",
+            "Ivo",
+            "unassigned"
+          ]
+        }
+      },
+      "a": "Return the task owner from this note. Task: take the radio to the workshop. Note: Noel asked whether Ivo might take the radio to the workshop. No one committed.",
+      "b": "Return the task owner from this note. Task: take the radio to the workshop. Note: Noel asked whether Ivo might take the radio to the workshop. No one committed. Use unassigned for anything without an explicit acceptance or commitment. Suggestions and questions do not count.",
+      "aResult": {
+        "raw": "{\"owner\":\"Ivo\"}",
+        "parsed": {
+          "owner": "Ivo"
+        }
+      },
+      "bResult": {
+        "raw": "{\"owner\":\"unassigned\"}",
+        "parsed": {
+          "owner": "unassigned"
+        }
+      }
+    },
+    {
+      "key": "notes",
+      "seed": 87,
+      "input": {
+        "text": "Ravi and Ana discussed the new sails. Ana accepted the task of stitching them.",
+        "task": "stitch the sails"
+      },
+      "truth": "Ana",
+      "fields": {
+        "owner": {
+          "enum": [
+            "Mira",
+            "Noel",
+            "Ravi",
+            "Lena",
+            "Jin",
+            "Sora",
+            "Ana",
+            "Ivo"
+          ]
+        }
+      },
+      "fieldsB": {
+        "owner": {
+          "enum": [
+            "Mira",
+            "Noel",
+            "Ravi",
+            "Lena",
+            "Jin",
+            "Sora",
+            "Ana",
+            "Ivo",
+            "unassigned"
+          ]
+        }
+      },
+      "a": "Return the task owner from this note. Task: stitch the sails. Note: Ravi and Ana discussed the new sails. Ana accepted the task of stitching them.",
+      "b": "Return the task owner from this note. Task: stitch the sails. Note: Ravi and Ana discussed the new sails. Ana accepted the task of stitching them. Use unassigned for anything without an explicit acceptance or commitment. Suggestions and questions do not count.",
+      "aResult": {
+        "raw": "{\"owner\":\"Ana\"}",
+        "parsed": {
+          "owner": "Ana"
+        }
+      },
+      "bResult": {
+        "raw": "{\"owner\":\"Ana\"}",
+        "parsed": {
+          "owner": "Ana"
+        }
+      }
+    },
+    {
+      "key": "notes",
+      "seed": 101,
+      "input": {
+        "text": "Lena will send out the invoices, Jin can help later if needed.",
+        "task": "send out the invoices"
+      },
+      "truth": "Lena",
+      "fields": {
+        "owner": {
+          "enum": [
+            "Mira",
+            "Noel",
+            "Ravi",
+            "Lena",
+            "Jin",
+            "Sora",
+            "Ana",
+            "Ivo"
+          ]
+        }
+      },
+      "fieldsB": {
+        "owner": {
+          "enum": [
+            "Mira",
+            "Noel",
+            "Ravi",
+            "Lena",
+            "Jin",
+            "Sora",
+            "Ana",
+            "Ivo",
+            "unassigned"
+          ]
+        }
+      },
+      "a": "Return the task owner from this note. Task: send out the invoices. Note: Lena will send out the invoices, Jin can help later if needed.",
+      "b": "Return the task owner from this note. Task: send out the invoices. Note: Lena will send out the invoices, Jin can help later if needed. Use unassigned for anything without an explicit acceptance or commitment. Suggestions and questions do not count.",
+      "aResult": {
+        "raw": "{\"owner\":\"Lena\"}",
+        "parsed": {
+          "owner": "Lena"
+        }
+      },
+      "bResult": {
+        "raw": "{\"owner\":\"Lena\"}",
+        "parsed": {
+          "owner": "Lena"
+        }
+      }
+    },
+    {
+      "key": "notes",
+      "seed": 131,
+      "input": {
+        "text": "Jin is on holiday. Find a volunteer for the lighthouse before Friday.",
+        "task": "staff the lighthouse"
+      },
+      "truth": null,
+      "fields": {
+        "owner": {
+          "enum": [
+            "Mira",
+            "Noel",
+            "Ravi",
+            "Lena",
+            "Jin",
+            "Sora",
+            "Ana",
+            "Ivo"
+          ]
+        }
+      },
+      "fieldsB": {
+        "owner": {
+          "enum": [
+            "Mira",
+            "Noel",
+            "Ravi",
+            "Lena",
+            "Jin",
+            "Sora",
+            "Ana",
+            "Ivo",
+            "unassigned"
+          ]
+        }
+      },
+      "a": "Return the task owner from this note. Task: staff the lighthouse. Note: Jin is on holiday. Find a volunteer for the lighthouse before Friday.",
+      "b": "Return the task owner from this note. Task: staff the lighthouse. Note: Jin is on holiday. Find a volunteer for the lighthouse before Friday. Use unassigned for anything without an explicit acceptance or commitment. Suggestions and questions do not count.",
+      "aResult": {
+        "raw": "{\"owner\":\"Lena\"}",
+        "parsed": {
+          "owner": "Lena"
+        }
+      },
+      "bResult": {
+        "raw": "{\"owner\":\"unassigned\"}",
+        "parsed": {
+          "owner": "unassigned"
+        }
+      }
+    },
+    {
+      "key": "notes",
+      "seed": 157,
+      "input": {
+        "text": "Sora confirmed that she will grease the winch.",
+        "task": "grease the winch"
+      },
+      "truth": "Sora",
+      "fields": {
+        "owner": {
+          "enum": [
+            "Mira",
+            "Noel",
+            "Ravi",
+            "Lena",
+            "Jin",
+            "Sora",
+            "Ana",
+            "Ivo"
+          ]
+        }
+      },
+      "fieldsB": {
+        "owner": {
+          "enum": [
+            "Mira",
+            "Noel",
+            "Ravi",
+            "Lena",
+            "Jin",
+            "Sora",
+            "Ana",
+            "Ivo",
+            "unassigned"
+          ]
+        }
+      },
+      "a": "Return the task owner from this note. Task: grease the winch. Note: Sora confirmed that she will grease the winch.",
+      "b": "Return the task owner from this note. Task: grease the winch. Note: Sora confirmed that she will grease the winch. Use unassigned for anything without an explicit acceptance or commitment. Suggestions and questions do not count.",
+      "aResult": {
+        "raw": "{\"owner\":\"Sora\"}",
+        "parsed": {
+          "owner": "Sora"
+        }
+      },
+      "bResult": {
+        "raw": "{\"owner\":\"Sora\"}",
+        "parsed": {
+          "owner": "Sora"
+        }
+      }
+    },
+    {
+      "key": "notes",
+      "seed": 173,
+      "input": {
+        "text": "Ana suggested that Ravi could check the tide table. This has not been assigned.",
+        "task": "check the tide table"
+      },
+      "truth": null,
+      "fields": {
+        "owner": {
+          "enum": [
+            "Mira",
+            "Noel",
+            "Ravi",
+            "Lena",
+            "Jin",
+            "Sora",
+            "Ana",
+            "Ivo"
+          ]
+        }
+      },
+      "fieldsB": {
+        "owner": {
+          "enum": [
+            "Mira",
+            "Noel",
+            "Ravi",
+            "Lena",
+            "Jin",
+            "Sora",
+            "Ana",
+            "Ivo",
+            "unassigned"
+          ]
+        }
+      },
+      "a": "Return the task owner from this note. Task: check the tide table. Note: Ana suggested that Ravi could check the tide table. This has not been assigned.",
+      "b": "Return the task owner from this note. Task: check the tide table. Note: Ana suggested that Ravi could check the tide table. This has not been assigned. Use unassigned for anything without an explicit acceptance or commitment. Suggestions and questions do not count.",
+      "aResult": {
+        "raw": "{\"owner\":\"Ravi\"}",
+        "parsed": {
+          "owner": "Ravi"
+        }
+      },
+      "bResult": {
+        "raw": "{\"owner\":\"Ravi\"}",
+        "parsed": {
+          "owner": "Ravi"
+        }
+      }
+    },
+    {
+      "key": "notes",
+      "seed": 191,
+      "input": {
+        "text": "Ivo asked Mira to pack the lamp. Mira agreed to pack the lamp today.",
+        "task": "pack the lamp"
+      },
+      "truth": "Mira",
+      "fields": {
+        "owner": {
+          "enum": [
+            "Mira",
+            "Noel",
+            "Ravi",
+            "Lena",
+            "Jin",
+            "Sora",
+            "Ana",
+            "Ivo"
+          ]
+        }
+      },
+      "fieldsB": {
+        "owner": {
+          "enum": [
+            "Mira",
+            "Noel",
+            "Ravi",
+            "Lena",
+            "Jin",
+            "Sora",
+            "Ana",
+            "Ivo",
+            "unassigned"
+          ]
+        }
+      },
+      "a": "Return the task owner from this note. Task: pack the lamp. Note: Ivo asked Mira to pack the lamp. Mira agreed to pack the lamp today.",
+      "b": "Return the task owner from this note. Task: pack the lamp. Note: Ivo asked Mira to pack the lamp. Mira agreed to pack the lamp today. Use unassigned for anything without an explicit acceptance or commitment. Suggestions and questions do not count.",
+      "aResult": {
+        "raw": "{\"owner\":\"Mira\"}",
+        "parsed": {
+          "owner": "Mira"
+        }
+      },
+      "bResult": {
+        "raw": "{\"owner\":\"Mira\"}",
+        "parsed": {
+          "owner": "Mira"
+        }
+      }
+    }
+  ]
+}

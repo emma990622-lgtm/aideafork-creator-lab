@@ -1,0 +1,250 @@
+{
+  "trials": [
+    {
+      "seed": 41,
+      "variant": "base",
+      "raw": [
+        30,
+        48,
+        66,
+        82
+      ],
+      "passed": false,
+      "nearest": [
+        18,
+        48,
+        66,
+        82
+      ],
+      "change": 12
+    },
+    {
+      "seed": 41,
+      "variant": "brief",
+      "raw": [
+        18,
+        48,
+        74,
+        88
+      ],
+      "passed": false,
+      "nearest": [
+        18,
+        48,
+        70,
+        88
+      ],
+      "change": 4
+    },
+    {
+      "seed": 63,
+      "variant": "base",
+      "raw": [
+        30,
+        48,
+        66,
+        82
+      ],
+      "passed": false,
+      "nearest": [
+        18,
+        48,
+        66,
+        82
+      ],
+      "change": 12
+    },
+    {
+      "seed": 63,
+      "variant": "brief",
+      "raw": [
+        18,
+        42,
+        66,
+        88
+      ],
+      "passed": true,
+      "nearest": [
+        18,
+        42,
+        66,
+        88
+      ],
+      "change": 0
+    },
+    {
+      "seed": 87,
+      "variant": "base",
+      "raw": [
+        30,
+        48,
+        66,
+        82
+      ],
+      "passed": false,
+      "nearest": [
+        18,
+        48,
+        66,
+        82
+      ],
+      "change": 12
+    },
+    {
+      "seed": 87,
+      "variant": "brief",
+      "raw": [
+        18,
+        48,
+        74,
+        94
+      ],
+      "passed": true,
+      "nearest": [
+        18,
+        48,
+        74,
+        94
+      ],
+      "change": 0
+    },
+    {
+      "seed": 101,
+      "variant": "base",
+      "raw": [
+        30,
+        48,
+        66,
+        82
+      ],
+      "passed": false,
+      "nearest": [
+        18,
+        48,
+        66,
+        82
+      ],
+      "change": 12
+    },
+    {
+      "seed": 101,
+      "variant": "brief",
+      "raw": [
+        18,
+        30,
+        74,
+        88
+      ],
+      "passed": false,
+      "nearest": [
+        18,
+        38,
+        66,
+        88
+      ],
+      "change": 16
+    },
+    {
+      "seed": 131,
+      "variant": "base",
+      "raw": [
+        30,
+        48,
+        66,
+        82
+      ],
+      "passed": false,
+      "nearest": [
+        18,
+        48,
+        66,
+        82
+      ],
+      "change": 12
+    },
+    {
+      "seed": 131,
+      "variant": "brief",
+      "raw": [
+        18,
+        48,
+        74,
+        88
+      ],
+      "passed": false,
+      "nearest": [
+        18,
+        48,
+        70,
+        88
+      ],
+      "change": 4
+    },
+    {
+      "seed": 157,
+      "variant": "base",
+      "raw": [
+        30,
+        48,
+        66,
+        82
+      ],
+      "passed": false,
+      "nearest": [
+        18,
+        48,
+        66,
+        82
+      ],
+      "change": 12
+    },
+    {
+      "seed": 157,
+      "variant": "brief",
+      "raw": [
+        18,
+        48,
+        74,
+        94
+      ],
+      "passed": true,
+      "nearest": [
+        18,
+        48,
+        74,
+        94
+      ],
+      "change": 0
+    }
+  ],
+  "before": {
+    "levels": [
+      30,
+      48,
+      66,
+      82
+    ],
+    "ink": [
+      "#2c4c51",
+      "#57777d",
+      "#85a6ac",
+      "#b0d2d9"
+    ],
+    "passes": false
+  },
+  "after": {
+    "levels": [
+      18,
+      48,
+      70,
+      88
+    ],
+    "ink": [
+      "#0f3036",
+      "#57777d",
+      "#8fb1b7",
+      "#c0e3ea"
+    ],
+    "passes": true
+  }
+}

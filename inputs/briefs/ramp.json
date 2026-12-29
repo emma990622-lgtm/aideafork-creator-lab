@@ -1,0 +1,207 @@
+{
+  "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "systemPrompt": "You are the art director of an original seaside repair game. Choose parameters for the provided renderer. Return a single JSON object matching its schema. Values are interpreted literally, with no further text.",
+  "prompt": "Choose the 4 ink values in a teal ramp for a small pixel-art diving helmet, from dark to light. Each number is the perceptual lightness of a named swatch in this material.",
+  "constraint": " Use a deep outline at 18. Two consecutive steps should always have a gap of at least 15 and at most 30. Make the final glint at least 82. Fill each field in the specified order. Check neighboring differences.",
+  "fields": {
+    "border": [
+      18,
+      23,
+      30,
+      38,
+      42,
+      48,
+      55,
+      60,
+      66,
+      70,
+      74,
+      82,
+      88,
+      94
+    ],
+    "shade": [
+      18,
+      23,
+      30,
+      38,
+      42,
+      48,
+      55,
+      60,
+      66,
+      70,
+      74,
+      82,
+      88,
+      94
+    ],
+    "base": [
+      18,
+      23,
+      30,
+      38,
+      42,
+      48,
+      55,
+      60,
+      66,
+      70,
+      74,
+      82,
+      88,
+      94
+    ],
+    "glint": [
+      18,
+      23,
+      30,
+      38,
+      42,
+      48,
+      55,
+      60,
+      66,
+      70,
+      74,
+      82,
+      88,
+      94
+    ]
+  },
+  "temperature": 0.65,
+  "attempts": [
+    {
+      "seed": 41,
+      "variant": "base",
+      "raw": "{\"border\": 30, \"shade\": 48, \"base\": 66, \"glint\": 82}",
+      "data": {
+        "border": 30,
+        "shade": 48,
+        "base": 66,
+        "glint": 82
+      }
+    },
+    {
+      "seed": 41,
+      "variant": "brief",
+      "raw": "{\"border\": 18, \"shade\": 48, \"base\": 74, \"glint\": 88}",
+      "data": {
+        "border": 18,
+        "shade": 48,
+        "base": 74,
+        "glint": 88
+      }
+    },
+    {
+      "seed": 63,
+      "variant": "base",
+      "raw": "{\"border\": 30, \"shade\": 48, \"base\": 66, \"glint\": 82}",
+      "data": {
+        "border": 30,
+        "shade": 48,
+        "base": 66,
+        "glint": 82
+      }
+    },
+    {
+      "seed": 63,
+      "variant": "brief",
+      "raw": "{\"border\": 18, \"shade\": 42, \"base\": 66, \"glint\": 88}",
+      "data": {
+        "border": 18,
+        "shade": 42,
+        "base": 66,
+        "glint": 88
+      }
+    },
+    {
+      "seed": 87,
+      "variant": "base",
+      "raw": "{\"border\":30,\"shade\":48,\"base\":66,\"glint\":82}",
+      "data": {
+        "border": 30,
+        "shade": 48,
+        "base": 66,
+        "glint": 82
+      }
+    },
+    {
+      "seed": 87,
+      "variant": "brief",
+      "raw": "{\"border\": 18, \"shade\": 48, \"base\": 74, \"glint\": 94}",
+      "data": {
+        "border": 18,
+        "shade": 48,
+        "base": 74,
+        "glint": 94
+      }
+    },
+    {
+      "seed": 101,
+      "variant": "base",
+      "raw": "{\"border\":30,\"shade\":48,\"base\":66,\"glint\":82}",
+      "data": {
+        "border": 30,
+        "shade": 48,
+        "base": 66,
+        "glint": 82
+      }
+    },
+    {
+      "seed": 101,
+      "variant": "brief",
+      "raw": "{\"border\": 18, \"shade\": 30, \"base\": 74, \"glint\": 88}",
+      "data": {
+        "border": 18,
+        "shade": 30,
+        "base": 74,
+        "glint": 88
+      }
+    },
+    {
+      "seed": 131,
+      "variant": "base",
+      "raw": "{\"border\":30,\"shade\":48,\"base\":66,\"glint\":82}",
+      "data": {
+        "border": 30,
+        "shade": 48,
+        "base": 66,
+        "glint": 82
+      }
+    },
+    {
+      "seed": 131,
+      "variant": "brief",
+      "raw": "{\"border\": 18, \"shade\": 48, \"base\": 74, \"glint\": 88}",
+      "data": {
+        "border": 18,
+        "shade": 48,
+        "base": 74,
+        "glint": 88
+      }
+    },
+    {
+      "seed": 157,
+      "variant": "base",
+      "raw": "{\"border\": 30, \"shade\": 48, \"base\": 66, \"glint\": 82}",
+      "data": {
+        "border": 30,
+        "shade": 48,
+        "base": 66,
+        "glint": 82
+      }
+    },
+    {
+      "seed": 157,
+      "variant": "brief",
+      "raw": "{\"border\": 18, \"shade\": 48, \"base\": 74, \"glint\": 94}",
+      "data": {
+        "border": 18,
+        "shade": 48,
+        "base": 74,
+        "glint": 94
+      }
+    }
+  ]
+}

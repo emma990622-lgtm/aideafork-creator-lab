@@ -1,0 +1,10 @@
+{
+  "before": {
+    "changed_corner_pixels": 517,
+    "compared_pixels": 784
+  },
+  "after": {
+    "changed_corner_pixels": 0,
+    "compared_pixels": 784
+  }
+}

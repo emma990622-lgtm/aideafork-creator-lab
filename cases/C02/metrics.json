@@ -1,0 +1,58 @@
+{
+  "full_tracks": [
+    {
+      "track": "harbor-a",
+      "integrated": -32.48,
+      "gain_dB": 9.48,
+      "corrected": -23.0,
+      "sample_peak_dBFS": -11.42
+    },
+    {
+      "track": "harbor-b",
+      "integrated": -23.24,
+      "gain_dB": 0.24,
+      "corrected": -23.0,
+      "sample_peak_dBFS": -6.65
+    },
+    {
+      "track": "bay-a",
+      "integrated": -25.46,
+      "gain_dB": 2.46,
+      "corrected": -23.0,
+      "sample_peak_dBFS": -9.39
+    },
+    {
+      "track": "bay-b",
+      "integrated": -20.3,
+      "gain_dB": -2.7,
+      "corrected": -23.0,
+      "sample_peak_dBFS": -8.54
+    },
+    {
+      "track": "dock-a",
+      "integrated": -31.02,
+      "gain_dB": 8.02,
+      "corrected": -23.0,
+      "sample_peak_dBFS": -12.29
+    },
+    {
+      "track": "dock-b",
+      "integrated": -19.5,
+      "gain_dB": -3.5,
+      "corrected": -23.0,
+      "sample_peak_dBFS": -9.74
+    }
+  ],
+  "spread_LU": 12.98,
+  "corrected_spread_LU": 0.0,
+  "before": {
+    "seconds": 10.5,
+    "peak_dBFS": -6.48,
+    "lufs": -22.87
+  },
+  "after": {
+    "seconds": 10.5,
+    "peak_dBFS": -6.65,
+    "lufs": -23.05
+  }
+}

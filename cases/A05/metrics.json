@@ -1,0 +1,14 @@
+{
+  "before": {
+    "vertices": 1944,
+    "faces": 1920,
+    "non_manifold": 48,
+    "boundary": 48
+  },
+  "after": {
+    "vertices": 1920,
+    "faces": 1920,
+    "non_manifold": 0,
+    "boundary": 0
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "rows": [
+    {
+      "seed": 41,
+      "truth": "unassigned",
+      "base": "Ravi",
+      "optional": "unassigned"
+    },
+    {
+      "seed": 63,
+      "truth": "unassigned",
+      "base": "Ivo",
+      "optional": "unassigned"
+    },
+    {
+      "seed": 87,
+      "truth": "Ana",
+      "base": "Ana",
+      "optional": "Ana"
+    },
+    {
+      "seed": 101,
+      "truth": "Lena",
+      "base": "Lena",
+      "optional": "Lena"
+    },
+    {
+      "seed": 131,
+      "truth": "unassigned",
+      "base": "Lena",
+      "optional": "unassigned"
+    },
+    {
+      "seed": 157,
+      "truth": "Sora",
+      "base": "Sora",
+      "optional": "Sora"
+    },
+    {
+      "seed": 173,
+      "truth": "unassigned",
+      "base": "Ravi",
+      "optional": "Ravi"
+    },
+    {
+      "seed": 191,
+      "truth": "Mira",
+      "base": "Mira",
+      "optional": "Mira"
+    }
+  ],
+  "owner_matches": [
+    4,
+    7
+  ],
+  "invented_assignments": [
+    4,
+    1
+  ]
+}

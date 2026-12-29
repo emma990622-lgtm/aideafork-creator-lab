@@ -1,0 +1,164 @@
+{
+  "before": {
+    "mesh_count": 120,
+    "triangles": 60640,
+    "lowest_mm": -0.0,
+    "transforms": [
+      {
+        "id": 0,
+        "center": [
+          -2.115,
+          -0.73
+        ],
+        "yaw": 0,
+        "scale": 1
+      },
+      {
+        "id": 1,
+        "center": [
+          -0.785,
+          -0.73
+        ],
+        "yaw": 0,
+        "scale": 1
+      },
+      {
+        "id": 2,
+        "center": [
+          0.545,
+          -0.73
+        ],
+        "yaw": 0,
+        "scale": 1
+      },
+      {
+        "id": 3,
+        "center": [
+          1.875,
+          -0.73
+        ],
+        "yaw": 0,
+        "scale": 1
+      },
+      {
+        "id": 4,
+        "center": [
+          -1.875,
+          0.73
+        ],
+        "yaw": 0,
+        "scale": 1
+      },
+      {
+        "id": 5,
+        "center": [
+          -0.545,
+          0.73
+        ],
+        "yaw": 0,
+        "scale": 1
+      },
+      {
+        "id": 6,
+        "center": [
+          0.785,
+          0.73
+        ],
+        "yaw": 0,
+        "scale": 1
+      },
+      {
+        "id": 7,
+        "center": [
+          2.115,
+          0.73
+        ],
+        "yaw": 0,
+        "scale": 1
+      }
+    ],
+    "unique_transform_pairs": 1,
+    "min_pot_clearance_mm": 39.6
+  },
+  "after": {
+    "mesh_count": 120,
+    "triangles": 60640,
+    "lowest_mm": -0.0,
+    "transforms": [
+      {
+        "id": 0,
+        "center": [
+          -2.115,
+          -0.73
+        ],
+        "yaw": 79,
+        "scale": 0.86
+      },
+      {
+        "id": 1,
+        "center": [
+          -0.785,
+          -0.73
+        ],
+        "yaw": 78,
+        "scale": 1.09
+      },
+      {
+        "id": 2,
+        "center": [
+          0.545,
+          -0.73
+        ],
+        "yaw": 312,
+        "scale": 1.08
+      },
+      {
+        "id": 3,
+        "center": [
+          1.875,
+          -0.73
+        ],
+        "yaw": 277,
+        "scale": 0.91
+      },
+      {
+        "id": 4,
+        "center": [
+          -1.875,
+          0.73
+        ],
+        "yaw": 148,
+        "scale": 1.1
+      },
+      {
+        "id": 5,
+        "center": [
+          -0.545,
+          0.73
+        ],
+        "yaw": 43,
+        "scale": 1.01
+      },
+      {
+        "id": 6,
+        "center": [
+          0.785,
+          0.73
+        ],
+        "yaw": 134,
+        "scale": 1.1
+      },
+      {
+        "id": 7,
+        "center": [
+          2.115,
+          0.73
+        ],
+        "yaw": 270,
+        "scale": 0.91
+      }
+    ],
+    "unique_transform_pairs": 8,
+    "min_pot_clearance_mm": 31.66
+  }
+}

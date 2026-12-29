@@ -1,0 +1,172 @@
+{
+  "rows": [
+    {
+      "seed": 41,
+      "expected_line": 2,
+      "lines": [
+        2,
+        2
+      ],
+      "given": [
+        "On the wet steps, the buckle caught on my sleeve twice.",
+        "On the wet steps, the buckle caught on my sleeve twice."
+      ],
+      "exact": [
+        true,
+        true
+      ],
+      "relevant": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 63,
+      "expected_line": 1,
+      "lines": [
+        1,
+        2
+      ],
+      "given": [
+        "I could not make out the green light until I was right beside it.",
+        "There were three warning bells."
+      ],
+      "exact": [
+        true,
+        true
+      ],
+      "relevant": [
+        true,
+        false
+      ]
+    },
+    {
+      "seed": 87,
+      "expected_line": 3,
+      "lines": [
+        3,
+        3
+      ],
+      "given": [
+        "Half a day went on finding the right size of screw.",
+        "Half a day went on finding the right size of screw."
+      ],
+      "exact": [
+        true,
+        true
+      ],
+      "relevant": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 101,
+      "expected_line": 3,
+      "lines": [
+        0,
+        3
+      ],
+      "given": [
+        "The list was empty after I pressed save.",
+        "I pressed save and it spun for a minute, then the list was empty."
+      ],
+      "exact": [
+        false,
+        true
+      ],
+      "relevant": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 131,
+      "expected_line": 2,
+      "lines": [
+        2,
+        2
+      ],
+      "given": [
+        "Those new grips were comfortable, even with gloves on.",
+        "Those new grips were comfortable, even with gloves on."
+      ],
+      "exact": [
+        true,
+        true
+      ],
+      "relevant": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 157,
+      "expected_line": 1,
+      "lines": [
+        1,
+        1
+      ],
+      "given": [
+        "Not a single crate survived the trip without a dent.",
+        "Not a single crate survived the trip without a dent."
+      ],
+      "exact": [
+        true,
+        true
+      ],
+      "relevant": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 173,
+      "expected_line": 3,
+      "lines": [
+        3,
+        3
+      ],
+      "given": [
+        "I tapped the chart twice and it zoomed the wrong way.",
+        "I tapped the chart twice and it zoomed the wrong way."
+      ],
+      "exact": [
+        true,
+        true
+      ],
+      "relevant": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 191,
+      "expected_line": 2,
+      "lines": [
+        2,
+        2
+      ],
+      "given": [
+        "The hatch took both hands and my shoulder to close.",
+        "The hatch took both hands and my shoulder to close."
+      ],
+      "exact": [
+        true,
+        true
+      ],
+      "relevant": [
+        true,
+        true
+      ]
+    }
+  ],
+  "exact_source": [
+    7,
+    8
+  ],
+  "expected_sentence": [
+    7,
+    7
+  ]
+}

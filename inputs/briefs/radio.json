@@ -1,0 +1,42 @@
+{
+  "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "systemPrompt": "You are the art director of an original seaside repair game. Choose parameters for the provided renderer. Return a single JSON object matching its schema. Values are interpreted literally, with no further text.",
+  "prompt": "Design a charming battery-powered field radio for a pier workshop. Pick one palette, a case profile, one grille layout and a tuning indicator. It will be seen at a three-quarter view. Favor strong shape hierarchy and a bold color accent.",
+  "fields": {
+    "palette": [
+      "jade",
+      "marine",
+      "vermilion",
+      "ochre"
+    ],
+    "profile": [
+      "wide",
+      "tall",
+      "classic"
+    ],
+    "grille": [
+      "perforated",
+      "vertical",
+      "horizontal"
+    ],
+    "pointer": [
+      "coral",
+      "bone",
+      "orange"
+    ]
+  },
+  "temperature": 0.65,
+  "attempts": [
+    {
+      "seed": 41,
+      "variant": "base",
+      "raw": "{\"palette\":\"marine\",\"profile\":\"tall\",\"grille\":\"vertical\",\"pointer\":\"coral\"}",
+      "data": {
+        "palette": "marine",
+        "profile": "tall",
+        "grille": "vertical",
+        "pointer": "coral"
+      }
+    }
+  ]
+}

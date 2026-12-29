@@ -1,0 +1,14 @@
+{
+  "before": {
+    "inward_quads": 600,
+    "faces": 1920,
+    "inward_triangles_after_import": 1200,
+    "triangles": 3840
+  },
+  "after": {
+    "inward_quads": 0,
+    "faces": 1920,
+    "inward_triangles_after_import": 0,
+    "triangles": 3840
+  }
+}

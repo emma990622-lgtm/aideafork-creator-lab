@@ -1,0 +1,10 @@
+{
+  "before": {
+    "partial_pixels": 590,
+    "mean_edge_rgb_abs_error": 24.97
+  },
+  "after": {
+    "partial_pixels": 590,
+    "mean_edge_rgb_abs_error": 0
+  }
+}

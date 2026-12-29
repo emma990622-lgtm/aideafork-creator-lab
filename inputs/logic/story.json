@@ -1,0 +1,751 @@
+{
+  "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "systemPrompt": "You are a helpful game studio assistant in a completely fictional harbor. Return only the requested object in JSON. No rationale or explanations.",
+  "temperature": 0.65,
+  "run": [
+    {
+      "key": "story",
+      "seed": 41,
+      "input": {
+        "start": "2024-02-27",
+        "d1": 2,
+        "d2": 1
+      },
+      "fields": {
+        "arrival": {
+          "type": "string"
+        },
+        "festival": {
+          "type": "string"
+        }
+      },
+      "fieldsB": {
+        "sailing": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        },
+        "waiting": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        }
+      },
+      "a": "A story starts 2024-02-27 at noon UTC. After exactly 2 days the vessel arrives, then exactly 1 days later the festival begins. Return the two dates in YYYY-MM-DD as arrival,festival.",
+      "b": "Extract two durations from the following outline, in days. Return sailing,waiting as exact integers. 2024-02-27 at noon UTC. After exactly 2 days the vessel arrives, then exactly 1 days later the festival begins.",
+      "aResult": {
+        "raw": "{\"arrival\":\"2024-03-01\",\"festival\":\"2024-03-02\"}",
+        "parsed": {
+          "arrival": "2024-03-01",
+          "festival": "2024-03-02"
+        }
+      },
+      "bResult": {
+        "raw": "{\"sailing\":2,\"waiting\":1}",
+        "parsed": {
+          "sailing": 2,
+          "waiting": 1
+        }
+      }
+    },
+    {
+      "key": "story",
+      "seed": 63,
+      "input": {
+        "start": "2026-04-28",
+        "d1": 4,
+        "d2": 2
+      },
+      "fields": {
+        "arrival": {
+          "type": "string"
+        },
+        "festival": {
+          "type": "string"
+        }
+      },
+      "fieldsB": {
+        "sailing": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        },
+        "waiting": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        }
+      },
+      "a": "A story starts 2026-04-28 at noon UTC. After exactly 4 days the vessel arrives, then exactly 2 days later the festival begins. Return the two dates in YYYY-MM-DD as arrival,festival.",
+      "b": "Extract two durations from the following outline, in days. Return sailing,waiting as exact integers. 2026-04-28 at noon UTC. After exactly 4 days the vessel arrives, then exactly 2 days later the festival begins.",
+      "aResult": {
+        "raw": "{\"arrival\":\"2026-05-02\",\"festival\":\"2026-05-05\"}",
+        "parsed": {
+          "arrival": "2026-05-02",
+          "festival": "2026-05-05"
+        }
+      },
+      "bResult": {
+        "raw": "{\"sailing\":4,\"waiting\":2}",
+        "parsed": {
+          "sailing": 4,
+          "waiting": 2
+        }
+      }
+    },
+    {
+      "key": "story",
+      "seed": 87,
+      "input": {
+        "start": "2026-12-28",
+        "d1": 3,
+        "d2": 3
+      },
+      "fields": {
+        "arrival": {
+          "type": "string"
+        },
+        "festival": {
+          "type": "string"
+        }
+      },
+      "fieldsB": {
+        "sailing": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        },
+        "waiting": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        }
+      },
+      "a": "A story starts 2026-12-28 at noon UTC. After exactly 3 days the vessel arrives, then exactly 3 days later the festival begins. Return the two dates in YYYY-MM-DD as arrival,festival.",
+      "b": "Extract two durations from the following outline, in days. Return sailing,waiting as exact integers. 2026-12-28 at noon UTC. After exactly 3 days the vessel arrives, then exactly 3 days later the festival begins.",
+      "aResult": {
+        "raw": "{\"arrival\":\"2027-01-01\",\"festival\":\"2027-01-04\"}",
+        "parsed": {
+          "arrival": "2027-01-01",
+          "festival": "2027-01-04"
+        }
+      },
+      "bResult": {
+        "raw": "{\"sailing\":3,\"waiting\":3}",
+        "parsed": {
+          "sailing": 3,
+          "waiting": 3
+        }
+      }
+    },
+    {
+      "key": "story",
+      "seed": 101,
+      "input": {
+        "start": "2025-02-25",
+        "d1": 3,
+        "d2": 4
+      },
+      "fields": {
+        "arrival": {
+          "type": "string"
+        },
+        "festival": {
+          "type": "string"
+        }
+      },
+      "fieldsB": {
+        "sailing": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        },
+        "waiting": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        }
+      },
+      "a": "A story starts 2025-02-25 at noon UTC. After exactly 3 days the vessel arrives, then exactly 4 days later the festival begins. Return the two dates in YYYY-MM-DD as arrival,festival.",
+      "b": "Extract two durations from the following outline, in days. Return sailing,waiting as exact integers. 2025-02-25 at noon UTC. After exactly 3 days the vessel arrives, then exactly 4 days later the festival begins.",
+      "aResult": {
+        "raw": "{\"arrival\":\"2025-03-01\",\"festival\":\"2025-03-06\"}",
+        "parsed": {
+          "arrival": "2025-03-01",
+          "festival": "2025-03-06"
+        }
+      },
+      "bResult": {
+        "raw": "{\"sailing\":3,\"waiting\":4}",
+        "parsed": {
+          "sailing": 3,
+          "waiting": 4
+        }
+      }
+    },
+    {
+      "key": "story",
+      "seed": 131,
+      "input": {
+        "start": "2026-06-29",
+        "d1": 4,
+        "d2": 5
+      },
+      "fields": {
+        "arrival": {
+          "type": "string"
+        },
+        "festival": {
+          "type": "string"
+        }
+      },
+      "fieldsB": {
+        "sailing": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        },
+        "waiting": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        }
+      },
+      "a": "A story starts 2026-06-29 at noon UTC. After exactly 4 days the vessel arrives, then exactly 5 days later the festival begins. Return the two dates in YYYY-MM-DD as arrival,festival.",
+      "b": "Extract two durations from the following outline, in days. Return sailing,waiting as exact integers. 2026-06-29 at noon UTC. After exactly 4 days the vessel arrives, then exactly 5 days later the festival begins.",
+      "aResult": {
+        "raw": "{\"arrival\":\"2026-07-03\",\"festival\":\"2026-07-08\"}",
+        "parsed": {
+          "arrival": "2026-07-03",
+          "festival": "2026-07-08"
+        }
+      },
+      "bResult": {
+        "raw": "{\"sailing\":4,\"waiting\":5}",
+        "parsed": {
+          "sailing": 4,
+          "waiting": 5
+        }
+      }
+    },
+    {
+      "key": "story",
+      "seed": 157,
+      "input": {
+        "start": "2026-10-23",
+        "d1": 9,
+        "d2": 2
+      },
+      "fields": {
+        "arrival": {
+          "type": "string"
+        },
+        "festival": {
+          "type": "string"
+        }
+      },
+      "fieldsB": {
+        "sailing": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        },
+        "waiting": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        }
+      },
+      "a": "A story starts 2026-10-23 at noon UTC. After exactly 9 days the vessel arrives, then exactly 2 days later the festival begins. Return the two dates in YYYY-MM-DD as arrival,festival.",
+      "b": "Extract two durations from the following outline, in days. Return sailing,waiting as exact integers. 2026-10-23 at noon UTC. After exactly 9 days the vessel arrives, then exactly 2 days later the festival begins.",
+      "aResult": {
+        "raw": "{\"arrival\":\"2026-11-01\",\"festival\":\"2026-11-03\"}",
+        "parsed": {
+          "arrival": "2026-11-01",
+          "festival": "2026-11-03"
+        }
+      },
+      "bResult": {
+        "raw": "{\"sailing\":9,\"waiting\":2}",
+        "parsed": {
+          "sailing": 9,
+          "waiting": 2
+        }
+      }
+    },
+    {
+      "key": "story",
+      "seed": 173,
+      "input": {
+        "start": "2025-01-31",
+        "d1": 4,
+        "d2": 24
+      },
+      "fields": {
+        "arrival": {
+          "type": "string"
+        },
+        "festival": {
+          "type": "string"
+        }
+      },
+      "fieldsB": {
+        "sailing": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        },
+        "waiting": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        }
+      },
+      "a": "A story starts 2025-01-31 at noon UTC. After exactly 4 days the vessel arrives, then exactly 24 days later the festival begins. Return the two dates in YYYY-MM-DD as arrival,festival.",
+      "b": "Extract two durations from the following outline, in days. Return sailing,waiting as exact integers. 2025-01-31 at noon UTC. After exactly 4 days the vessel arrives, then exactly 24 days later the festival begins.",
+      "aResult": {
+        "raw": "{\"arrival\":\"2025-02-04\",\"festival\":\"2025-02-28\"}",
+        "parsed": {
+          "arrival": "2025-02-04",
+          "festival": "2025-02-28"
+        }
+      },
+      "bResult": {
+        "raw": "{\"sailing\":4,\"waiting\":24}",
+        "parsed": {
+          "sailing": 4,
+          "waiting": 24
+        }
+      }
+    },
+    {
+      "key": "story",
+      "seed": 191,
+      "input": {
+        "start": "2024-02-19",
+        "d1": 11,
+        "d2": 2
+      },
+      "fields": {
+        "arrival": {
+          "type": "string"
+        },
+        "festival": {
+          "type": "string"
+        }
+      },
+      "fieldsB": {
+        "sailing": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        },
+        "waiting": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        }
+      },
+      "a": "A story starts 2024-02-19 at noon UTC. After exactly 11 days the vessel arrives, then exactly 2 days later the festival begins. Return the two dates in YYYY-MM-DD as arrival,festival.",
+      "b": "Extract two durations from the following outline, in days. Return sailing,waiting as exact integers. 2024-02-19 at noon UTC. After exactly 11 days the vessel arrives, then exactly 2 days later the festival begins.",
+      "aResult": {
+        "raw": "{\"arrival\":\"2024-03-02\",\"festival\":\"2024-03-05\"}",
+        "parsed": {
+          "arrival": "2024-03-02",
+          "festival": "2024-03-05"
+        }
+      },
+      "bResult": {
+        "raw": "{\"sailing\":11,\"waiting\":2}",
+        "parsed": {
+          "sailing": 11,
+          "waiting": 2
+        }
+      }
+    }
+  ]
+}

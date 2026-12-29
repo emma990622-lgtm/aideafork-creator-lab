@@ -1,0 +1,188 @@
+{
+  "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "systemPrompt": "You are the art director of an original seaside repair game. Choose parameters for the provided renderer. Return a single JSON object matching its schema. Values are interpreted literally, with no further text.",
+  "prompt": "Choose frame counts for a short attack by a small clockwork mallet with a danger signal. The game runs at 60 fps. briefHold = extra visual freeze on impact, recovery = return to start. Try for readable, punchy timing.",
+  "constraint": " This particular test requires a warning of at least 18 frames before the strike. Keep swing at 3-6 frames, briefHold at 2-4 frames and the total warning+swing+briefHold+recovery exactly 40 frames.",
+  "fields": {
+    "warning": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "swing": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      12
+    ],
+    "briefHold": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+    ],
+    "recovery": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ]
+  },
+  "temperature": 0.65,
+  "attempts": [
+    {
+      "seed": 41,
+      "variant": "base",
+      "raw": "{\"warning\": 6, \"swing\": 5, \"briefHold\": 2, \"recovery\": 8}",
+      "data": {
+        "warning": 6,
+        "swing": 5,
+        "briefHold": 2,
+        "recovery": 8
+      }
+    },
+    {
+      "seed": 41,
+      "variant": "brief",
+      "raw": "{\"warning\":18,\"swing\":3,\"briefHold\":2,\"recovery\":14}",
+      "data": {
+        "warning": 18,
+        "swing": 3,
+        "briefHold": 2,
+        "recovery": 14
+      }
+    },
+    {
+      "seed": 63,
+      "variant": "base",
+      "raw": "{\"warning\": 8, \"swing\": 5, \"briefHold\": 2, \"recovery\": 10}",
+      "data": {
+        "warning": 8,
+        "swing": 5,
+        "briefHold": 2,
+        "recovery": 10
+      }
+    },
+    {
+      "seed": 63,
+      "variant": "brief",
+      "raw": "{\"warning\":18,\"swing\":3,\"briefHold\":2,\"recovery\":14}",
+      "data": {
+        "warning": 18,
+        "swing": 3,
+        "briefHold": 2,
+        "recovery": 14
+      }
+    },
+    {
+      "seed": 87,
+      "variant": "base",
+      "raw": "{\"warning\": 8, \"swing\": 5, \"briefHold\": 2, \"recovery\": 10}",
+      "data": {
+        "warning": 8,
+        "swing": 5,
+        "briefHold": 2,
+        "recovery": 10
+      }
+    },
+    {
+      "seed": 87,
+      "variant": "brief",
+      "raw": "{\"warning\":18,\"swing\":3,\"briefHold\":2,\"recovery\":14}",
+      "data": {
+        "warning": 18,
+        "swing": 3,
+        "briefHold": 2,
+        "recovery": 14
+      }
+    },
+    {
+      "seed": 101,
+      "variant": "base",
+      "raw": "{\"warning\": 8, \"swing\": 5, \"briefHold\": 2, \"recovery\": 10}",
+      "data": {
+        "warning": 8,
+        "swing": 5,
+        "briefHold": 2,
+        "recovery": 10
+      }
+    },
+    {
+      "seed": 101,
+      "variant": "brief",
+      "raw": "{\"warning\":18,\"swing\":3,\"briefHold\":2,\"recovery\":10}",
+      "data": {
+        "warning": 18,
+        "swing": 3,
+        "briefHold": 2,
+        "recovery": 10
+      }
+    },
+    {
+      "seed": 131,
+      "variant": "base",
+      "raw": "{\"warning\": 8, \"swing\": 5, \"briefHold\": 2, \"recovery\": 10}",
+      "data": {
+        "warning": 8,
+        "swing": 5,
+        "briefHold": 2,
+        "recovery": 10
+      }
+    },
+    {
+      "seed": 131,
+      "variant": "brief",
+      "raw": "{\"warning\":18,\"swing\":3,\"briefHold\":2,\"recovery\":10}",
+      "data": {
+        "warning": 18,
+        "swing": 3,
+        "briefHold": 2,
+        "recovery": 10
+      }
+    },
+    {
+      "seed": 157,
+      "variant": "base",
+      "raw": "{\"warning\": 8, \"swing\": 5, \"briefHold\": 2, \"recovery\": 10}",
+      "data": {
+        "warning": 8,
+        "swing": 5,
+        "briefHold": 2,
+        "recovery": 10
+      }
+    },
+    {
+      "seed": 157,
+      "variant": "brief",
+      "raw": "{\"warning\":18,\"swing\":3,\"briefHold\":2,\"recovery\":14}",
+      "data": {
+        "warning": 18,
+        "swing": 3,
+        "briefHold": 2,
+        "recovery": 14
+      }
+    }
+  ]
+}

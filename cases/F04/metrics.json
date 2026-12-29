@@ -1,0 +1,20 @@
+{
+  "before": {
+    "contaminated_samples": 128,
+    "total_samples": 8192,
+    "last_column": [
+      111,
+      125,
+      119
+    ]
+  },
+  "after": {
+    "contaminated_samples": 0,
+    "total_samples": 8192,
+    "last_column": [
+      36,
+      143,
+      153
+    ]
+  }
+}

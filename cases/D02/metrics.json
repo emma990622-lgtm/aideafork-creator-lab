@@ -1,0 +1,30 @@
+{
+  "rgb": [
+    [
+      219,
+      93,
+      59
+    ],
+    [
+      31,
+      151,
+      92
+    ],
+    [
+      85,
+      128,
+      232
+    ]
+  ],
+  "neutral_byte": [
+    132,
+    132,
+    132
+  ],
+  "before": {
+    "distinct_gray_centers": 1
+  },
+  "after": {
+    "distinct_gray_centers": 3
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "ink": [
+    16,
+    41,
+    57
+  ],
+  "region": [
+    0.06,
+    0.22,
+    0.34,
+    0.74
+  ],
+  "before": {
+    "width": 1672,
+    "height": 941,
+    "rect_pixels": [
+      100,
+      207,
+      568,
+      696
+    ],
+    "samples": 228852,
+    "below_4_5_pct": 54.345,
+    "min_contrast": 1,
+    "p05_contrast": 1.07,
+    "strong_edges_pct": 12.137
+  },
+  "after": {
+    "width": 1672,
+    "height": 941,
+    "rect_pixels": [
+      100,
+      207,
+      568,
+      696
+    ],
+    "samples": 228852,
+    "below_4_5_pct": 0,
+    "min_contrast": 8.21,
+    "p05_contrast": 9.5,
+    "strong_edges_pct": 0
+  }
+}

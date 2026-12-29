@@ -1,0 +1,22 @@
+{
+  "before": [
+    {
+      "weakEdges": 12,
+      "total": 178
+    },
+    {
+      "weakEdges": 177,
+      "total": 178
+    }
+  ],
+  "after": [
+    {
+      "weakEdges": 0,
+      "total": 178
+    },
+    {
+      "weakEdges": 0,
+      "total": 178
+    }
+  ]
+}

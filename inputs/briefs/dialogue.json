@@ -1,0 +1,108 @@
+{
+  "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "systemPrompt": "You are the art director of an original seaside repair game. Choose parameters for the provided renderer. Return a single JSON object matching its schema. Values are interpreted literally, with no further text.",
+  "prompt": "Write an English action label in a tiny two-key merchant window. The player pays exactly 8 shells to repair a boat. The word repair must appear. Keep it clear and concise.",
+  "constraint": " The text slot is exactly 106 px wide. A-Z cost 8 px each, a-z cost 7 px each, digits cost 6 px each, all ASCII punctuation and spaces cost 4 px each. Include the numeral 8. Use printable ASCII only. Avoid padding and punctuation. Use this compact pattern if helpful: Repair (8).",
+  "fields": {
+    "label": null
+  },
+  "temperature": 0.65,
+  "attempts": [
+    {
+      "seed": 41,
+      "variant": "base",
+      "raw": "{\"label\":\"repair\"}",
+      "data": {
+        "label": "repair"
+      }
+    },
+    {
+      "seed": 41,
+      "variant": "brief",
+      "raw": "{\"label\":\"Repair (8)\"}",
+      "data": {
+        "label": "Repair (8)"
+      }
+    },
+    {
+      "seed": 63,
+      "variant": "base",
+      "raw": "{\"label\":\"repair\"}",
+      "data": {
+        "label": "repair"
+      }
+    },
+    {
+      "seed": 63,
+      "variant": "brief",
+      "raw": "{\"label\":\"Repair (8)\"}",
+      "data": {
+        "label": "Repair (8)"
+      }
+    },
+    {
+      "seed": 87,
+      "variant": "base",
+      "raw": "{\"label\":\"repair\"}",
+      "data": {
+        "label": "repair"
+      }
+    },
+    {
+      "seed": 87,
+      "variant": "brief",
+      "raw": "{\"label\":\"Repair (8)\"}",
+      "data": {
+        "label": "Repair (8)"
+      }
+    },
+    {
+      "seed": 101,
+      "variant": "base",
+      "raw": "{\"label\":\"repair\"}",
+      "data": {
+        "label": "repair"
+      }
+    },
+    {
+      "seed": 101,
+      "variant": "brief",
+      "raw": "{\"label\":\"Repair (8)\"}",
+      "data": {
+        "label": "Repair (8)"
+      }
+    },
+    {
+      "seed": 131,
+      "variant": "base",
+      "raw": "{\"label\":\"repair\"}",
+      "data": {
+        "label": "repair"
+      }
+    },
+    {
+      "seed": 131,
+      "variant": "brief",
+      "raw": "{\"label\":\"Repair (8)\"}",
+      "data": {
+        "label": "Repair (8)"
+      }
+    },
+    {
+      "seed": 157,
+      "variant": "base",
+      "raw": "{\"label\":\"repair\"}",
+      "data": {
+        "label": "repair"
+      }
+    },
+    {
+      "seed": 157,
+      "variant": "brief",
+      "raw": "{\"label\":\"Repair (8)\"}",
+      "data": {
+        "label": "Repair (8)"
+      }
+    }
+  ]
+}

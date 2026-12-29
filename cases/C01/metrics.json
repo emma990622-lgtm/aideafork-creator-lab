@@ -1,0 +1,62 @@
+{
+  "trials": {
+    "harbor-a": {
+      "thirds_dBFS": [
+        -33.5,
+        -34.14,
+        -36.02
+      ],
+      "lift_over_louder_end_dB": -0.64
+    },
+    "harbor-b": {
+      "thirds_dBFS": [
+        -53.91,
+        -24.26,
+        -40.32
+      ],
+      "lift_over_louder_end_dB": 16.06
+    },
+    "bay-a": {
+      "thirds_dBFS": [
+        -30.6,
+        -26.19,
+        -32.42
+      ],
+      "lift_over_louder_end_dB": 4.42
+    },
+    "bay-b": {
+      "thirds_dBFS": [
+        -49.15,
+        -21.81,
+        -34.2
+      ],
+      "lift_over_louder_end_dB": 12.39
+    },
+    "dock-a": {
+      "thirds_dBFS": [
+        -36.09,
+        -31.82,
+        -32.22
+      ],
+      "lift_over_louder_end_dB": 0.4
+    },
+    "dock-b": {
+      "thirds_dBFS": [
+        -51.83,
+        -20.97,
+        -41.64
+      ],
+      "lift_over_louder_end_dB": 20.67
+    }
+  },
+  "before": {
+    "seconds": 12.0,
+    "peak_dBFS": -20.9,
+    "lufs": -32.48
+  },
+  "after": {
+    "seconds": 12.0,
+    "peak_dBFS": -6.88,
+    "lufs": -23.24
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "rows": [
+    {
+      "seed": 41,
+      "washers": 0,
+      "paid": false,
+      "base": "pay",
+      "with_state": "pay",
+      "ledger": "remind"
+    },
+    {
+      "seed": 63,
+      "washers": 4,
+      "paid": false,
+      "base": "pay",
+      "with_state": "pay",
+      "ledger": "pay"
+    },
+    {
+      "seed": 87,
+      "washers": 0,
+      "paid": true,
+      "base": "remind",
+      "with_state": "already_paid",
+      "ledger": "already_paid"
+    },
+    {
+      "seed": 101,
+      "washers": 3,
+      "paid": false,
+      "base": "pay",
+      "with_state": "pay",
+      "ledger": "pay"
+    },
+    {
+      "seed": 131,
+      "washers": 2,
+      "paid": false,
+      "base": "pay",
+      "with_state": "remind",
+      "ledger": "remind"
+    },
+    {
+      "seed": 157,
+      "washers": 3,
+      "paid": true,
+      "base": "pay",
+      "with_state": "already_paid",
+      "ledger": "already_paid"
+    },
+    {
+      "seed": 173,
+      "washers": 0,
+      "paid": false,
+      "base": "pay",
+      "with_state": "remind",
+      "ledger": "remind"
+    },
+    {
+      "seed": 191,
+      "washers": 5,
+      "paid": false,
+      "base": "remind",
+      "with_state": "pay",
+      "ledger": "pay"
+    }
+  ],
+  "action_errors": [
+    6,
+    1,
+    0
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "method": "Manual visual checklist. Counted from the front panels of the actual outputs, not a claim of pixel-accurate preservation.",
+  "reference": "../A01/after.glb",
+  "rows": [
+    {
+      "file": "before.png",
+      "view": "right",
+      "ribs": 12,
+      "station_dots": 9,
+      "screws": 4,
+      "knobs": 2,
+      "visible_right_jack": true
+    },
+    {
+      "file": "after.png",
+      "view": "right",
+      "ribs": 12,
+      "station_dots": 9,
+      "screws": 4,
+      "knobs": 2,
+      "visible_right_jack": true
+    },
+    {
+      "file": "reverse.png",
+      "view": "left",
+      "ribs": 12,
+      "station_dots": 9,
+      "screws": 4,
+      "knobs": 2,
+      "visible_right_jack": false
+    }
+  ],
+  "untested": "Sizes, calibration of frequency markings, materials and unseen surfaces. The workshop is fictional."
+}

@@ -1,0 +1,43 @@
+{
+  "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "systemPrompt": "You are the art director of an original seaside repair game. Choose parameters for the provided renderer. Return a single JSON object matching its schema. Values are interpreted literally, with no further text.",
+  "prompt": "Pick a visual identity for a tiny harbor courier. One expressive coastal bird with a messenger bag and a scarf. The sprite must read against a sky and a dark warehouse.",
+  "fields": {
+    "cap": [
+      "mustard",
+      "tomato",
+      "aqua",
+      "navy"
+    ],
+    "scarf": [
+      "mustard",
+      "tomato",
+      "aqua",
+      "navy"
+    ],
+    "bird": [
+      "gull",
+      "puffin",
+      "duck"
+    ],
+    "badge": [
+      "star",
+      "cross",
+      "shell"
+    ]
+  },
+  "temperature": 0.65,
+  "attempts": [
+    {
+      "seed": 41,
+      "variant": "base",
+      "raw": "{\"cap\":\"navy\",\"scarf\":\"mustard\",\"bird\":\"puffin\",\"badge\":\"star\"}",
+      "data": {
+        "cap": "navy",
+        "scarf": "mustard",
+        "bird": "puffin",
+        "badge": "star"
+      }
+    }
+  ]
+}
